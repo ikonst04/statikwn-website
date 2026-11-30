@@ -1,0 +1,3982 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title data-i18n="meta.title">STATIKΩΝ — Υπηρεσίες Πολιτικού Μηχανικού</title>
+  <meta name="description" data-i18n="meta.desc" content="Η STATIKΩΝ προσφέρει επαγγελματικές υπηρεσίες πολιτικού μηχανικού, στατικές μελέτες και συμβουλευτική έργων. Ζητήστε προσφορά σήμερα." />
+  <meta name="theme-color" content="#10283e" />
+  <meta name="robots" content="noindex, nofollow" />
+  <style>
+:root {
+  --blue-950: #061a2c;
+  --blue-900: #0a2540;
+  --blue-800: #10375f;
+  --blue-700: #144b82;
+  --blue-600: #1762ad;
+  --blue-500: #1e6fd9;
+  --blue-400: #428ce3;
+  --blue-300: #79afe9;
+  --blue-100: #dceafb;
+  --blue-50: #f2f7fd;
+
+  --white: #ffffff;
+
+  --gray-900: #172033;
+  --gray-800: #253044;
+  --gray-700: #344054;
+  --gray-600: #475467;
+  --gray-500: #667085;
+  --gray-400: #98a2b3;
+  --gray-300: #d0d5dd;
+  --gray-200: #e4e7ec;
+  --gray-100: #f2f4f7;
+  --gray-50: #f9fafb;
+
+  --success: #16803d;
+  --error: #c7352d;
+
+  --radius-sm: 8px;
+  --radius: 14px;
+  --radius-lg: 22px;
+
+  --shadow-sm: 0 4px 14px rgba(10, 37, 64, 0.06);
+  --shadow: 0 12px 34px rgba(10, 37, 64, 0.1);
+  --shadow-lg: 0 22px 60px rgba(6, 26, 44, 0.18);
+
+  --maxw: 1180px;
+  --header-height: 76px;
+}
+
+
+/* RESET */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: calc(var(--header-height) + 20px);
+}
+
+body {
+  min-width: 320px;
+
+  font-family:
+    Inter,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Helvetica,
+    Arial,
+    sans-serif;
+
+  color: var(--gray-700);
+
+  line-height: 1.65;
+
+  background-color: var(--white);
+
+  background-image:
+    linear-gradient(
+      rgba(255, 255, 255, 0.96),
+      rgba(255, 255, 255, 0.96)
+    ),
+    url("https://raw.githubusercontent.com/ikonst04/statikwn-website/statikwn-v2-preview/images/blueprint-bg.svg");
+
+  background-repeat: repeat;
+
+  background-size:
+    auto,
+    900px 900px;
+
+  text-rendering: optimizeLegibility;
+
+  -webkit-font-smoothing: antialiased;
+}
+
+img {
+  max-width: 100%;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+a {
+  color: inherit;
+}
+
+.container {
+  width: min(90%, var(--maxw));
+
+  margin-inline: auto;
+}
+
+.container.narrow {
+  max-width: 760px;
+}
+
+
+/* HEADER */
+
+.site-header {
+  position: sticky;
+
+  top: 0;
+
+  z-index: 50;
+
+  height: var(--header-height);
+
+  background:
+    rgba(6, 26, 44, 0.96);
+
+  border-bottom:
+    1px solid
+    rgba(255, 255, 255, 0.09);
+
+  box-shadow:
+    0 8px 28px
+    rgba(6, 26, 44, 0.16);
+
+  backdrop-filter: blur(14px);
+
+  -webkit-backdrop-filter: blur(14px);
+}
+
+.nav-wrap {
+  position: relative;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  height: 100%;
+}
+
+.brand {
+  display: flex;
+
+  align-items: center;
+
+  text-decoration: none;
+}
+
+.brand-logo {
+  display: block;
+
+  width: auto;
+
+  height: 62px;
+
+  object-fit: contain;
+}
+
+.nav {
+  display: flex;
+
+  align-items: center;
+
+  gap: 1.8rem;
+}
+
+.nav > a {
+  position: relative;
+
+  padding: 0.35rem 0;
+
+  color:
+    rgba(255, 255, 255, 0.86);
+
+  text-decoration: none;
+
+  font-size: 0.93rem;
+
+  font-weight: 600;
+
+  letter-spacing: 0.01em;
+
+  transition:
+    color 0.2s ease,
+    opacity 0.2s ease;
+}
+
+.nav > a::after {
+  content: "";
+
+  position: absolute;
+
+  left: 0;
+
+  right: 100%;
+
+  bottom: 0;
+
+  height: 2px;
+
+  border-radius: 10px;
+
+  background: var(--blue-300);
+
+  transition:
+    right 0.25s ease;
+}
+
+.nav > a:hover {
+  color: var(--white);
+}
+
+.nav > a:hover::after {
+  right: 0;
+}
+
+
+/* LANGUAGE SWITCH */
+
+.lang-switch {
+  display: flex;
+
+  align-items: center;
+
+  gap: 0.35rem;
+
+  padding-left: 0.25rem;
+}
+
+.lang-btn {
+  padding: 0.15rem 0.25rem;
+
+  color: #9fb6d6;
+
+  background: none;
+
+  border: 0;
+
+  cursor: pointer;
+
+  font-weight: 700;
+
+  font-size: 0.82rem;
+
+  letter-spacing: 0.07em;
+
+  transition:
+    color 0.2s ease;
+}
+
+.lang-btn:hover {
+  color: var(--white);
+}
+
+.lang-btn.active {
+  color: var(--white);
+
+  text-decoration: underline;
+
+  text-decoration-color: var(--blue-300);
+
+  text-underline-offset: 5px;
+
+  text-decoration-thickness: 2px;
+}
+
+.lang-sep {
+  color:
+    rgba(255, 255, 255, 0.28);
+}
+
+.nav-toggle {
+  display: none;
+
+  flex-direction: column;
+
+  justify-content: center;
+
+  gap: 5px;
+
+  width: 42px;
+
+  height: 42px;
+
+  padding: 8px;
+
+  background: transparent;
+
+  border:
+    1px solid
+    rgba(255, 255, 255, 0.13);
+
+  border-radius: 9px;
+
+  cursor: pointer;
+}
+
+.nav-toggle span {
+  width: 100%;
+
+  height: 2px;
+
+  background: var(--white);
+
+  border-radius: 5px;
+
+  transition:
+    transform 0.3s ease,
+    opacity 0.3s ease;
+}
+
+
+/* HERO */
+
+.hero {
+  position: relative;
+
+  isolation: isolate;
+
+  min-height: 620px;
+
+  display: flex;
+
+  align-items: center;
+
+  overflow: hidden;
+
+  color: var(--white);
+
+  text-align: center;
+
+  background:
+    linear-gradient(
+      120deg,
+      rgba(6, 26, 44, 0.98) 0%,
+      rgba(10, 37, 64, 0.94) 48%,
+      rgba(20, 75, 130, 0.88) 100%
+    ),
+    url("https://raw.githubusercontent.com/ikonst04/statikwn-website/statikwn-v2-preview/images/blueprint-bg.svg");
+
+  background-size:
+    auto,
+    850px 850px;
+
+  background-position: center;
+}
+
+.hero::before {
+  content: "";
+
+  position: absolute;
+
+  z-index: -1;
+
+  width: 560px;
+
+  height: 560px;
+
+  top: -240px;
+
+  right: -130px;
+
+  border-radius: 50%;
+
+  background:
+    radial-gradient(
+      circle,
+      rgba(66, 140, 227, 0.3),
+      rgba(66, 140, 227, 0)
+    );
+}
+
+.hero::after {
+  content: "";
+
+  position: absolute;
+
+  z-index: -1;
+
+  width: 420px;
+
+  height: 420px;
+
+  bottom: -280px;
+
+  left: -100px;
+
+  border:
+    1px solid
+    rgba(255, 255, 255, 0.12);
+
+  border-radius: 50%;
+}
+
+.hero-inner {
+  position: relative;
+
+  padding-block: 7rem;
+}
+
+.hero-inner::before {
+  content:
+    "STRUCTURAL ENGINEERING";
+
+  display: block;
+
+  margin-bottom: 1.2rem;
+
+  color: var(--blue-300);
+
+  font-size: 0.75rem;
+
+  font-weight: 800;
+
+  letter-spacing: 0.24em;
+}
+
+.hero h1 {
+  max-width: 880px;
+
+  margin:
+    0 auto 1.4rem;
+
+  font-size:
+    clamp(
+      2.7rem,
+      5vw,
+      4.7rem
+    );
+
+  line-height: 1.08;
+
+  letter-spacing: -0.035em;
+
+  text-wrap: balance;
+}
+
+.hero p {
+  max-width: 770px;
+
+  margin:
+    0 auto 2.35rem;
+
+  color:
+    rgba(255, 255, 255, 0.83);
+
+  font-size:
+    clamp(
+      1rem,
+      1.5vw,
+      1.18rem
+    );
+
+  line-height: 1.75;
+}
+
+.hero-actions {
+  display: flex;
+
+  justify-content: center;
+
+  flex-wrap: wrap;
+
+  gap: 0.9rem;
+}
+
+
+/* BUTTONS */
+
+.btn {
+  display: inline-flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  min-height: 50px;
+
+  padding:
+    0.82rem 1.65rem;
+
+  border:
+    1px solid transparent;
+
+  border-radius: 10px;
+
+  cursor: pointer;
+
+  text-decoration: none;
+
+  font-size: 0.97rem;
+
+  font-weight: 700;
+
+  letter-spacing: 0.01em;
+
+  transition:
+    transform 0.2s ease,
+    background-color 0.2s ease,
+    border-color 0.2s ease,
+    box-shadow 0.2s ease,
+    color 0.2s ease;
+}
+
+.btn:hover {
+  transform:
+    translateY(-2px);
+}
+
+.btn-primary {
+  color: var(--white);
+
+  background: var(--blue-500);
+
+  box-shadow:
+    0 10px 24px
+    rgba(30, 111, 217, 0.3);
+}
+
+.btn-primary:hover {
+  background: var(--blue-600);
+
+  box-shadow:
+    0 14px 32px
+    rgba(30, 111, 217, 0.4);
+}
+
+.btn-outline {
+  color: var(--white);
+
+  background:
+    rgba(255, 255, 255, 0.04);
+
+  border-color:
+    rgba(255, 255, 255, 0.56);
+}
+
+.btn-outline:hover {
+  color: var(--blue-900);
+
+  background: var(--white);
+
+  border-color: var(--white);
+}
+
+.btn-block {
+  width: 100%;
+}
+
+
+/* SECTIONS */
+
+.section {
+  position: relative;
+
+  padding: 6.5rem 0;
+}
+
+.section-alt {
+  background:
+    linear-gradient(
+      rgba(242, 247, 253, 0.95),
+      rgba(242, 247, 253, 0.95)
+    ),
+    url("https://raw.githubusercontent.com/ikonst04/statikwn-website/statikwn-v2-preview/images/blueprint-bg.svg");
+
+  background-size:
+    auto,
+    900px 900px;
+}
+
+.section-title {
+  position: relative;
+
+  margin-bottom: 1rem;
+
+  color: var(--blue-900);
+
+  text-align: center;
+
+  font-size:
+    clamp(
+      2rem,
+      3.5vw,
+      2.65rem
+    );
+
+  line-height: 1.2;
+
+  letter-spacing: -0.025em;
+}
+
+.section-title::after {
+  content: "";
+
+  display: block;
+
+  width: 52px;
+
+  height: 3px;
+
+  margin:
+    1rem auto 0;
+
+  border-radius: 10px;
+
+  background: var(--blue-500);
+}
+
+.section-subtitle {
+  max-width: 720px;
+
+  margin:
+    0 auto 3.5rem;
+
+  color: var(--gray-500);
+
+  text-align: center;
+
+  font-size: 1.03rem;
+}
+
+
+/* GRID */
+
+.grid {
+  display: grid;
+
+  gap: 1.5rem;
+}
+
+.grid-3 {
+  grid-template-columns:
+    repeat(
+      3,
+      minmax(0, 1fr)
+    );
+}
+
+.grid-2 {
+  grid-template-columns:
+    repeat(
+      2,
+      minmax(0, 1fr)
+    );
+}
+
+
+/* SERVICE CARDS */
+
+.card {
+  position: relative;
+
+  min-height: 285px;
+
+  padding: 2.1rem;
+
+  overflow: hidden;
+
+  background:
+    rgba(255, 255, 255, 0.97);
+
+  border:
+    1px solid
+    rgba(16, 55, 95, 0.1);
+
+  border-radius: var(--radius);
+
+  box-shadow: var(--shadow-sm);
+
+  transition:
+    transform 0.28s ease,
+    box-shadow 0.28s ease,
+    border-color 0.28s ease;
+}
+
+.card::before {
+  content: "";
+
+  position: absolute;
+
+  inset:
+    0 auto 0 0;
+
+  width: 4px;
+
+  background: var(--blue-500);
+
+  transform:
+    scaleY(0);
+
+  transform-origin: bottom;
+
+  transition:
+    transform 0.28s ease;
+}
+
+.card::after {
+  content: "";
+
+  position: absolute;
+
+  width: 150px;
+
+  height: 150px;
+
+  top: -90px;
+
+  right: -90px;
+
+  border-radius: 50%;
+
+  background:
+    rgba(30, 111, 217, 0.055);
+
+  transition:
+    transform 0.35s ease,
+    background 0.35s ease;
+}
+
+.card:hover {
+  transform:
+    translateY(-7px);
+
+  border-color:
+    rgba(30, 111, 217, 0.23);
+
+  box-shadow: var(--shadow);
+}
+
+.card:hover::before {
+  transform:
+    scaleY(1);
+}
+
+.card:hover::after {
+  transform:
+    scale(1.25);
+
+  background:
+    rgba(30, 111, 217, 0.09);
+}
+
+.card-icon {
+  position: relative;
+
+  z-index: 1;
+
+  display: inline-flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  width: 62px;
+
+  height: 62px;
+
+  margin-bottom: 1.35rem;
+
+  border:
+    1px solid
+    rgba(30, 111, 217, 0.16);
+
+  border-radius: 13px;
+
+  color: var(--blue-600);
+
+  background: var(--blue-50);
+
+  font-size: 1.85rem;
+
+  line-height: 1;
+
+  transition:
+    transform 0.28s ease,
+    background 0.28s ease,
+    color 0.28s ease;
+}
+
+.card:hover .card-icon {
+  transform:
+    translateY(-3px);
+
+  color: var(--white);
+
+  background: var(--blue-500);
+}
+
+.card h3 {
+  position: relative;
+
+  z-index: 1;
+
+  margin-bottom: 0.75rem;
+
+  color: var(--blue-800);
+
+  font-size: 1.16rem;
+
+  line-height: 1.35;
+}
+
+.card p {
+  position: relative;
+
+  z-index: 1;
+
+  color: var(--gray-500);
+
+  font-size: 0.96rem;
+}
+
+
+/* LEGACY PROJECT CARDS */
+
+.project {
+  overflow: hidden;
+
+  background: var(--white);
+
+  border:
+    1px solid
+    var(--gray-200);
+
+  border-radius: var(--radius);
+
+  box-shadow: var(--shadow-sm);
+}
+
+.project-img {
+  height: 220px;
+
+  background-position: center;
+
+  background-size: cover;
+}
+
+.project-body {
+  padding: 1.55rem;
+}
+
+.project-body h3 {
+  margin-bottom: 0.5rem;
+
+  color: var(--blue-800);
+}
+
+.project-body p {
+  color: var(--gray-500);
+
+  font-size: 0.95rem;
+}
+
+
+/* ================================================================ */
+/* PORTFOLIO / PROJECTS                                             */
+/* ================================================================ */
+
+.projects-section {
+  overflow: hidden;
+}
+
+.projects-header {
+  max-width: 820px;
+
+  margin:
+    0 auto 2.4rem;
+
+  text-align: center;
+}
+
+.section-label {
+  display: block;
+
+  margin-bottom: 0.55rem;
+
+  color: var(--blue-600);
+
+  font-size: 0.75rem;
+
+  font-weight: 800;
+
+  letter-spacing: 0.2em;
+
+  text-transform: uppercase;
+}
+
+.projects-header .section-title {
+  margin-bottom: 1rem;
+}
+
+.projects-header .section-subtitle {
+  margin-bottom: 0;
+}
+
+
+/* PROJECT FILTERS */
+
+.project-filters {
+  display: flex;
+
+  justify-content: center;
+
+  flex-wrap: wrap;
+
+  gap: 0.65rem;
+
+  margin-bottom: 2.8rem;
+}
+
+.filter-btn {
+  padding:
+    0.68rem 1.15rem;
+
+  color: var(--gray-600);
+
+  background:
+    rgba(255, 255, 255, 0.85);
+
+  border:
+    1px solid
+    var(--gray-300);
+
+  border-radius: 999px;
+
+  cursor: pointer;
+
+  font-size: 0.88rem;
+
+  font-weight: 650;
+
+  transition:
+    color 0.2s ease,
+    background 0.2s ease,
+    border-color 0.2s ease,
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.filter-btn:hover {
+  color: var(--blue-700);
+
+  border-color: var(--blue-300);
+
+  transform:
+    translateY(-1px);
+
+  box-shadow: var(--shadow-sm);
+}
+
+.filter-btn.active {
+  color: var(--white);
+
+  background: var(--blue-900);
+
+  border-color: var(--blue-900);
+
+  box-shadow:
+    0 8px 20px
+    rgba(10, 37, 64, 0.18);
+}
+
+.filter-btn:focus-visible {
+  outline:
+    3px solid
+    var(--blue-300);
+
+  outline-offset: 3px;
+}
+
+
+/* PROJECT GRID */
+
+.projects-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(
+      2,
+      minmax(0, 1fr)
+    );
+
+  gap:
+    2.4rem 2rem;
+}
+
+
+/* PROJECT CARD */
+
+.project-card {
+  min-width: 0;
+
+  cursor: pointer;
+
+  outline: none;
+}
+
+.project-image {
+  position: relative;
+
+  width: 100%;
+
+  aspect-ratio: 16 / 10;
+
+  overflow: hidden;
+
+  background: var(--blue-900);
+
+  border-radius: var(--radius);
+
+  box-shadow: var(--shadow-sm);
+}
+
+.project-image img {
+  display: block;
+
+  width: 100%;
+
+  height: 100%;
+
+  object-fit: cover;
+
+  transition:
+    transform 0.55s ease,
+    filter 0.4s ease;
+}
+
+.project-card:hover
+.project-image img {
+  transform:
+    scale(1.045);
+}
+
+.project-overlay {
+  position: absolute;
+
+  inset: 0;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  background:
+    linear-gradient(
+      rgba(6, 26, 44, 0.08),
+      rgba(6, 26, 44, 0.58)
+    );
+
+  opacity: 0;
+
+  transition:
+    opacity 0.3s ease;
+}
+
+.project-card:hover
+.project-overlay {
+  opacity: 1;
+}
+
+.project-overlay span {
+  display: inline-flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  min-height: 44px;
+
+  padding:
+    0.65rem 1.15rem;
+
+  color: var(--white);
+
+  background:
+    rgba(6, 26, 44, 0.82);
+
+  border:
+    1px solid
+    rgba(255, 255, 255, 0.28);
+
+  border-radius: 999px;
+
+  backdrop-filter:
+    blur(6px);
+
+  font-size: 0.76rem;
+
+  font-weight: 800;
+
+  letter-spacing: 0.09em;
+
+  text-transform: uppercase;
+
+  transform:
+    translateY(8px);
+
+  transition:
+    transform 0.3s ease;
+}
+
+.project-card:hover
+.project-overlay span {
+  transform:
+    translateY(0);
+}
+
+.project-info {
+  padding-top: 1.15rem;
+}
+
+.project-category {
+  display: block;
+
+  margin-bottom: 0.35rem;
+
+  color: var(--blue-600);
+
+  font-size: 0.72rem;
+
+  font-weight: 800;
+
+  letter-spacing: 0.09em;
+
+  text-transform: uppercase;
+}
+
+.project-info h3 {
+  margin:
+    0 0 0.3rem;
+
+  color: var(--blue-900);
+
+  font-size: 1.25rem;
+
+  font-weight: 700;
+
+  line-height: 1.3;
+
+  letter-spacing: -0.015em;
+}
+
+.project-info p {
+  margin: 0;
+
+  color: var(--gray-500);
+
+  font-size: 0.91rem;
+}
+
+.project-card:focus-visible
+.project-image {
+  outline:
+    3px solid
+    var(--blue-400);
+
+  outline-offset: 4px;
+}
+
+
+/* PROJECT MODAL */
+
+body.modal-open {
+  overflow: hidden;
+}
+
+.project-modal {
+  position: fixed;
+
+  inset: 0;
+
+  z-index: 1000;
+
+  display: none;
+
+  align-items: center;
+
+  justify-content: center;
+
+  padding: 2rem;
+}
+
+.project-modal.active {
+  display: flex;
+}
+
+.modal-overlay {
+  position: absolute;
+
+  inset: 0;
+
+  background:
+    rgba(3, 14, 25, 0.88);
+
+  backdrop-filter:
+    blur(8px);
+}
+
+.modal-content {
+  position: relative;
+
+  z-index: 2;
+
+  width:
+    min(
+      1100px,
+      100%
+    );
+
+  max-height: 92vh;
+
+  overflow-y: auto;
+
+  padding:
+    clamp(
+      1.5rem,
+      4vw,
+      3rem
+    );
+
+  background: var(--white);
+
+  border:
+    1px solid
+    rgba(255, 255, 255, 0.12);
+
+  border-radius:
+    var(--radius-lg);
+
+  box-shadow:
+    0 30px 90px
+    rgba(0, 0, 0, 0.38);
+}
+
+.modal-close {
+  position: absolute;
+
+  top: 1.1rem;
+
+  right: 1.1rem;
+
+  z-index: 10;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  width: 44px;
+
+  height: 44px;
+
+  padding: 0;
+
+  color: var(--gray-700);
+
+  background: var(--gray-100);
+
+  border: 0;
+
+  border-radius: 50%;
+
+  cursor: pointer;
+
+  font-size: 1.8rem;
+
+  line-height: 1;
+
+  transition:
+    background 0.2s ease,
+    color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.modal-close:hover {
+  color: var(--white);
+
+  background: var(--blue-900);
+
+  transform:
+    rotate(5deg);
+}
+
+.modal-project-head {
+  max-width: 760px;
+
+  padding-right: 3.5rem;
+
+  margin-bottom: 2rem;
+}
+
+.modal-project-title {
+  margin:
+    0.3rem 0 0.35rem;
+
+  color: var(--blue-900);
+
+  font-size:
+    clamp(
+      1.8rem,
+      4vw,
+      2.65rem
+    );
+
+  line-height: 1.15;
+
+  letter-spacing: -0.03em;
+}
+
+.modal-location {
+  color: var(--gray-500);
+
+  font-size: 0.95rem;
+}
+
+.modal-gallery {
+  margin-bottom: 2.2rem;
+}
+
+.modal-stage {
+  position: relative;
+
+  width: 100%;
+
+  min-height: 360px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  overflow: hidden;
+
+  background: var(--gray-100);
+
+  border-radius: var(--radius);
+}
+
+.modal-project-image {
+  display: block;
+
+  width: 100%;
+
+  max-height: 620px;
+
+  object-fit: contain;
+}
+
+.modal-nav {
+  position: absolute;
+
+  top: 50%;
+
+  z-index: 3;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  width: 48px;
+
+  height: 48px;
+
+  padding: 0;
+
+  color: var(--white);
+
+  background:
+    rgba(6, 26, 44, 0.76);
+
+  border:
+    1px solid
+    rgba(255, 255, 255, 0.2);
+
+  border-radius: 50%;
+
+  cursor: pointer;
+
+  font-size: 1.85rem;
+
+  line-height: 1;
+
+  transform:
+    translateY(-50%);
+
+  transition:
+    background 0.2s ease,
+    transform 0.2s ease;
+}
+
+.modal-nav:hover {
+  background: var(--blue-900);
+
+  transform:
+    translateY(-50%)
+    scale(1.06);
+}
+
+.modal-nav[hidden] {
+  display: none;
+}
+
+.modal-prev {
+  left: 1rem;
+}
+
+.modal-next {
+  right: 1rem;
+}
+
+.modal-thumbs {
+  display: flex;
+
+  gap: 0.65rem;
+
+  margin-top: 0.8rem;
+
+  overflow-x: auto;
+
+  padding-bottom: 0.25rem;
+
+  scrollbar-width: thin;
+}
+
+.modal-thumb {
+  flex:
+    0 0 auto;
+
+  width: 90px;
+
+  height: 66px;
+
+  object-fit: cover;
+
+  border:
+    2px solid transparent;
+
+  border-radius: 8px;
+
+  opacity: 0.55;
+
+  cursor: pointer;
+
+  transition:
+    opacity 0.2s ease,
+    border-color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.modal-thumb:hover {
+  opacity: 0.85;
+
+  transform:
+    translateY(-2px);
+}
+
+.modal-thumb.active {
+  opacity: 1;
+
+  border-color: var(--blue-500);
+}
+
+.project-description {
+  max-width: 780px;
+}
+
+.project-description h4 {
+  margin:
+    1.6rem 0 0.55rem;
+
+  color: var(--blue-900);
+
+  font-size: 1rem;
+}
+
+.project-description
+h4:first-child {
+  margin-top: 0;
+}
+
+.project-description p {
+  color: var(--gray-600);
+
+  line-height: 1.75;
+}
+
+.modal-close:focus-visible,
+.modal-nav:focus-visible,
+.modal-thumb:focus-visible {
+  outline:
+    3px solid
+    var(--blue-300);
+
+  outline-offset: 3px;
+}
+
+
+/* QUOTE FORM */
+
+.quote-form {
+  padding:
+    clamp(
+      1.5rem,
+      4vw,
+      2.5rem
+    );
+
+  background:
+    rgba(255, 255, 255, 0.98);
+
+  border:
+    1px solid
+    rgba(16, 55, 95, 0.1);
+
+  border-radius:
+    var(--radius-lg);
+
+  box-shadow: var(--shadow);
+}
+
+.form-row {
+  display: flex;
+
+  gap: 1rem;
+}
+
+.form-row
+.form-group {
+  flex: 1;
+}
+
+.form-group {
+  margin-bottom: 1.25rem;
+}
+
+.form-group label {
+  display: block;
+
+  margin-bottom: 0.45rem;
+
+  color: var(--gray-700);
+
+  font-size: 0.92rem;
+
+  font-weight: 650;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+
+  padding:
+    0.84rem 0.9rem;
+
+  color: var(--gray-700);
+
+  background: var(--white);
+
+  border:
+    1px solid
+    var(--gray-300);
+
+  border-radius: 9px;
+
+  font-family: inherit;
+
+  font-size: 0.98rem;
+
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease,
+    background 0.2s ease;
+}
+
+.form-group textarea {
+  min-height: 145px;
+
+  resize: vertical;
+}
+
+.form-group input:hover,
+.form-group select:hover,
+.form-group textarea:hover {
+  border-color: var(--blue-300);
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: none;
+
+  border-color: var(--blue-500);
+
+  box-shadow:
+    0 0 0 4px
+    rgba(30, 111, 217, 0.11);
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+  color: var(--gray-400);
+}
+
+.form-note {
+  margin-top: 1rem;
+
+  text-align: center;
+
+  font-size: 0.94rem;
+
+  font-weight: 600;
+}
+
+.form-note.success {
+  color: var(--success);
+}
+
+.form-note.error {
+  color: var(--error);
+}
+
+
+/* CONTACT */
+
+.contact-grid {
+  text-align: center;
+}
+
+.contact-item {
+  position: relative;
+
+  min-height: 150px;
+
+  padding:
+    2rem 1.4rem;
+
+  background:
+    rgba(255, 255, 255, 0.77);
+
+  border:
+    1px solid
+    rgba(16, 55, 95, 0.09);
+
+  border-radius: var(--radius);
+
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    background 0.25s ease;
+}
+
+.contact-item:hover {
+  transform:
+    translateY(-5px);
+
+  background: var(--white);
+
+  box-shadow:
+    var(--shadow-sm);
+}
+
+.contact-item h3 {
+  margin-bottom: 0.65rem;
+
+  color: var(--blue-800);
+
+  font-size: 1rem;
+
+  text-transform: uppercase;
+
+  letter-spacing: 0.07em;
+}
+
+.contact-item p {
+  color: var(--gray-600);
+}
+
+.contact-item a {
+  color: var(--blue-600);
+
+  text-decoration: none;
+
+  font-weight: 650;
+
+  overflow-wrap: anywhere;
+}
+
+.contact-item a:hover {
+  color: var(--blue-800);
+
+  text-decoration: underline;
+
+  text-underline-offset: 4px;
+}
+
+
+/* FOOTER */
+
+.site-footer {
+  position: relative;
+
+  overflow: hidden;
+
+  padding: 3rem 0;
+
+  color:
+    rgba(255, 255, 255, 0.88);
+
+  text-align: center;
+
+  background:
+    linear-gradient(
+      rgba(6, 26, 44, 0.97),
+      rgba(6, 26, 44, 0.97)
+    ),
+    url("https://raw.githubusercontent.com/ikonst04/statikwn-website/statikwn-v2-preview/images/blueprint-bg.svg");
+
+  background-size:
+    auto,
+    850px 850px;
+}
+
+.site-footer::before {
+  content: "";
+
+  position: absolute;
+
+  width: 320px;
+
+  height: 320px;
+
+  top: -230px;
+
+  left: 50%;
+
+  border:
+    1px solid
+    rgba(255, 255, 255, 0.09);
+
+  border-radius: 50%;
+
+  transform:
+    translateX(-50%);
+}
+
+.footer-logo {
+  position: relative;
+
+  display: block;
+
+  width: auto;
+
+  height: 70px;
+
+  margin:
+    0 auto 0.6rem;
+}
+
+.site-footer p {
+  position: relative;
+}
+
+.footer-copy {
+  margin-top: 1.15rem;
+
+  color:
+    rgba(255, 255, 255, 0.56);
+
+  font-size: 0.87rem;
+}
+
+
+/* TABLET */
+
+@media
+(max-width: 900px) {
+
+  :root {
+    --header-height: 72px;
+  }
+
+  .grid-3 {
+    grid-template-columns:
+      repeat(
+        2,
+        minmax(0, 1fr)
+      );
+  }
+
+  .nav {
+    gap: 1.15rem;
+  }
+
+  .nav > a {
+    font-size: 0.88rem;
+  }
+
+  .hero {
+    min-height: 560px;
+  }
+
+  .section {
+    padding:
+      5.5rem 0;
+  }
+
+  .projects-grid {
+    grid-template-columns:
+      repeat(
+        2,
+        minmax(0, 1fr)
+      );
+  }
+}
+
+
+/* MOBILE */
+
+@media
+(max-width: 680px) {
+
+  .container {
+    width:
+      min(
+        91%,
+        var(--maxw)
+      );
+  }
+
+  .brand-logo {
+    height: 58px;
+  }
+
+  .nav-toggle {
+    display: flex;
+  }
+
+  .nav {
+    position: absolute;
+
+    top:
+      var(--header-height);
+
+    right: 0;
+
+    left: 0;
+
+    z-index: 40;
+
+    align-items: stretch;
+
+    flex-direction: column;
+
+    gap: 0;
+
+    padding:
+      0.75rem 5% 1rem;
+
+    background:
+      rgba(6, 26, 44, 0.99);
+
+    border-bottom:
+      1px solid
+      rgba(255, 255, 255, 0.09);
+
+    box-shadow:
+      0 18px 30px
+      rgba(6, 26, 44, 0.22);
+
+    opacity: 0;
+
+    pointer-events: none;
+
+    transform:
+      translateY(-18px);
+
+    transition:
+      transform 0.3s ease,
+      opacity 0.3s ease;
+  }
+
+  .nav.open {
+    opacity: 1;
+
+    pointer-events: auto;
+
+    transform:
+      translateY(0);
+  }
+
+  .nav > a {
+    padding:
+      0.85rem 0;
+
+    border-bottom:
+      1px solid
+      rgba(255, 255, 255, 0.07);
+  }
+
+  .nav > a::after {
+    display: none;
+  }
+
+  .lang-switch {
+    padding:
+      0.9rem 0 0;
+  }
+
+  .hero {
+    min-height: auto;
+  }
+
+  .hero-inner {
+    padding-block: 5.5rem;
+  }
+
+  .hero-inner::before {
+    margin-bottom: 1rem;
+
+    font-size: 0.68rem;
+
+    letter-spacing: 0.18em;
+  }
+
+  .hero h1 {
+    font-size:
+      clamp(
+        2.25rem,
+        11vw,
+        3.1rem
+      );
+  }
+
+  .hero p {
+    font-size: 1rem;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+
+    align-items: stretch;
+  }
+
+  .btn {
+    width: 100%;
+  }
+
+  .section {
+    padding:
+      4.5rem 0;
+  }
+
+  .section-subtitle {
+    margin-bottom: 2.5rem;
+  }
+
+  .grid-2,
+  .grid-3 {
+    grid-template-columns: 1fr;
+  }
+
+  .card {
+    min-height: auto;
+
+    padding: 1.7rem;
+  }
+
+  .projects-header {
+    margin-bottom: 1.8rem;
+  }
+
+  .projects-grid {
+    grid-template-columns: 1fr;
+
+    gap: 2rem;
+  }
+
+  .project-filters {
+    justify-content: flex-start;
+
+    gap: 0.5rem;
+
+    margin-bottom: 2rem;
+  }
+
+  .filter-btn {
+    padding:
+      0.6rem 0.9rem;
+
+    font-size: 0.8rem;
+  }
+
+  .project-image {
+    aspect-ratio: 4 / 3;
+  }
+
+  .form-row {
+    flex-direction: column;
+
+    gap: 0;
+  }
+
+  .quote-form {
+    padding: 1.35rem;
+
+    border-radius:
+      var(--radius);
+  }
+
+  .project-modal {
+    padding: 0.75rem;
+  }
+
+  .modal-content {
+    max-height: 96vh;
+
+    padding: 1.25rem;
+
+    border-radius:
+      var(--radius);
+  }
+
+  .modal-project-head {
+    padding-right: 3rem;
+
+    margin-bottom: 1.25rem;
+  }
+
+  .modal-stage {
+    min-height: 250px;
+  }
+
+  .modal-nav {
+    width: 41px;
+
+    height: 41px;
+
+    font-size: 1.6rem;
+  }
+
+  .modal-prev {
+    left: 0.45rem;
+  }
+
+  .modal-next {
+    right: 0.45rem;
+  }
+
+  .modal-thumb {
+    width: 68px;
+
+    height: 50px;
+  }
+}
+
+
+/* REDUCED MOTION */
+
+@media
+(prefers-reduced-motion: reduce) {
+
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration:
+      0.01ms !important;
+
+    animation-duration:
+      0.01ms !important;
+
+    animation-iteration-count:
+      1 !important;
+  }
+}
+
+
+/* ==========================================================
+   STATIKΩΝ — refined identity matched to the navy/blue logo.
+   Overrides only presentation; existing layout/behaviour stays.
+   ========================================================== */
+:root {
+  --blue-950: #0b2033;
+  --blue-900: #10283e;
+  --blue-800: #1b374c;
+  --blue-700: #24516c;
+  --blue-600: #267fa4;
+  --blue-500: #329ac5;
+  --blue-400: #63adcd;
+  --blue-300: #9bc9dc;
+  --blue-100: #e4f0f5;
+  --blue-50: #f3f8fa;
+  --gray-900: #202a31;
+  --gray-800: #34424b;
+  --gray-700: #43515a;
+  --gray-600: #53616b;
+  --gray-500: #697780;
+  --gray-300: #ced5d9;
+  --gray-200: #e1e5e7;
+  --gray-100: #f2f4f4;
+  --gray-50: #f8f9f8;
+  --shadow-sm: 0 4px 14px rgba(16,40,62,.04);
+  --shadow: 0 12px 30px rgba(16,40,62,.08);
+  --shadow-lg: 0 22px 50px rgba(16,40,62,.13);
+}
+body { background: #fff; }
+.site-header { background: rgba(16,40,62,.98); box-shadow: 0 3px 16px rgba(0,0,0,.08); }
+.nav > a::after, .section-title::after { background: var(--blue-500); }
+.lang-btn { color: #b6c7d1; }
+.hero {
+  /* Brand-aligned colour background; no building/photo in the hero. */
+  background: linear-gradient(125deg, #0b2033 0%, #10283e 58%, #183b55 100%);
+  background-image: linear-gradient(125deg, #0b2033 0%, #10283e 58%, #183b55 100%);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+.hero::before, .hero::after { display: none; }
+.hero-inner::before { color: #9bc9dc; }
+.hero p { color: rgba(255,255,255,.89); }
+.btn-primary { box-shadow: none; background: var(--blue-600); }
+.btn-primary:hover { background: var(--blue-700); box-shadow: 0 7px 19px rgba(16,40,62,.16); }
+.btn-outline:hover { color: var(--blue-900); }
+.section-alt { background: #f5f6f5; }
+.section-title::after { width: 44px; height: 2px; }
+.card, .quote-form, .contact-item { background: #fff; border-color: #dfe4e6; }
+.card { border-radius: 10px; }
+.card::after, .site-footer::before { display: none; }
+.card:hover { border-color: #a7ccd9; transform: translateY(-4px); }
+.card-icon { background: #edf5f8; border-color: #dceaf0; color: var(--blue-600); border-radius: 10px; }
+.card:hover .card-icon { background: var(--blue-600); }
+.project-image { border-radius: 10px; }
+.project-overlay { background: linear-gradient(rgba(11,32,51,.04),rgba(11,32,51,.55)); }
+.project-overlay span { background: rgba(16,40,62,.90); }
+.modal-overlay { background: rgba(8,23,36,.88); }
+.form-group input:focus, .form-group select:focus, .form-group textarea:focus {
+  border-color: var(--blue-500);
+  box-shadow: 0 0 0 3px rgba(50,154,197,.12);
+}
+.site-footer { background: #0b2033; }
+@media (max-width:680px) { .nav { background: #0b2033; } .hero { background-position: center; } }
+
+
+/* STATIKΩΝ — About, engineering approach and responsive polish */
+.about-section { background: #fff; }
+.about-layout { display: grid; grid-template-columns: minmax(0,1.02fr) minmax(0,1fr); gap: clamp(2rem,5vw,5rem); align-items: center; }
+.about-image-wrap { min-height: 410px; height: 100%; overflow: hidden; background: #e8eded; border-radius: 10px; }
+.about-image { width: 100%; height: 100%; min-height: 410px; display: block; object-fit: cover; }
+.about-content .section-label { margin-bottom: 1.2rem; }
+.about-content h2 { color: var(--blue-900); font-size: clamp(1.9rem,3.5vw,2.9rem); line-height: 1.18; letter-spacing: -.03em; margin-bottom: 1.4rem; }
+.about-content p { color: var(--gray-600); font-size: 1.02rem; margin-bottom: 1rem; }
+.about-content p:first-of-type { color: var(--gray-700); font-weight: 500; }
+.text-link { display: inline-flex; align-items: center; color: var(--blue-700); font-weight: 700; text-decoration: none; border-bottom: 1px solid var(--blue-400); padding-bottom: .3rem; margin-top: .6rem; }
+.text-link:hover { color: var(--blue-900); border-bottom-color: var(--blue-900); }
+.text-link:focus-visible { outline: 3px solid var(--blue-300); outline-offset: 4px; }
+.approach-band { padding: 2.6rem 0; background: var(--blue-900); color: #fff; }
+.approach-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 1.5rem; }
+.approach-item { display: flex; gap: 1rem; align-items: flex-start; padding: .5rem 1.4rem .5rem 0; }
+.approach-item + .approach-item { border-left: 1px solid rgba(255,255,255,.18); padding-left: 1.5rem; }
+.approach-number { color: #9bc9dc; font-size: .78rem; font-weight: 800; letter-spacing: .1em; padding-top: .26rem; }
+.approach-item h3 { font-size: 1.03rem; color: #fff; margin-bottom: .35rem; }
+.approach-item p { font-size: .9rem; color: rgba(255,255,255,.75); line-height: 1.5; }
+.gallery-empty { padding: 2.3rem; margin-top: 1.5rem; text-align: center; color: var(--gray-600); background: #fff; border: 1px solid var(--gray-200); border-radius: 10px; }
+.filter-btn[hidden], .gallery-empty[hidden] { display: none !important; }
+.card { min-height: 280px; }
+.card-icon { width: 54px; height: 54px; font-size: 1.5rem; }
+.contact-item { box-shadow: var(--shadow-sm); }
+.nav > a:focus-visible, .lang-btn:focus-visible, .btn:focus-visible { outline: 3px solid #9bc9dc; outline-offset: 4px; }
+@media (max-width: 900px) {
+ .about-layout { gap: 2rem; }
+ .about-image-wrap,.about-image { min-height: 340px; }
+}
+@media (max-width: 680px) {
+ .about-layout { grid-template-columns: 1fr; gap: 1.9rem; }
+ .about-image-wrap,.about-image { min-height: 0; height: auto; aspect-ratio: 4 / 3; }
+ .approach-grid { grid-template-columns: 1fr; gap: 0; }
+ .approach-item { padding: .8rem 0; }
+ .approach-item + .approach-item { border-left: 0; border-top: 1px solid rgba(255,255,255,.18); padding-left: 0; }
+ .card { min-height: auto; }
+}
+
+/* STATIKΩΝ 2.0 — editorial engineering consultancy preview */
+:root{--maxw:1240px;--blue-900:#172b38;--blue-800:#24404d;--blue-700:#28566a;--blue-600:#286178;--blue-500:#408ba2;--gray-700:#39444a;--gray-600:#515e65;--gray-500:#657279;--radius:3px;--radius-lg:4px;--header-height:82px;--shadow-sm:none;--shadow:none}
+body{background:#fff;font-family:Inter,"Segoe UI",Arial,sans-serif}
+.site-header{background:#10232f;box-shadow:none;border-bottom:1px solid #ffffff20}.nav{gap:1.55rem}.nav>a{font-weight:500}.nav>a[href="#quote"]{border:1px solid #a6c4cf;padding:.6rem 1rem}.nav>a[href="#quote"]::after{display:none}
+.hero{min-height:min(690px,84svh);text-align:left;background:#142b38;background-image:linear-gradient(90deg,rgba(10,26,36,.96) 0%,rgba(10,26,36,.89) 35%,rgba(10,26,36,.36) 100%),url("https://raw.githubusercontent.com/ikonst04/statikwn-website/statikwn-v2-preview/gallery/1%20-%20Apartment%20Buildings/multi-storey-block.jpg");background-position:center 55%;background-size:cover}
+.hero-inner{padding-block:7rem;max-width:var(--maxw)}.hero-inner::before{display:none}.hero-kicker{display:block;color:#a6c9d4;font-size:.73rem;font-weight:700;letter-spacing:.16em;margin-bottom:1.6rem}
+.hero h1{max-width:780px;margin:0 0 1.4rem;font-size:clamp(2.55rem,5.2vw,4.6rem);font-weight:650;line-height:1.07;text-wrap:pretty;letter-spacing:-.045em}.hero p{max-width:590px;margin:0 0 2rem;line-height:1.75;color:#edf1f3}.hero-actions{justify-content:flex-start}.btn{border-radius:3px;letter-spacing:.015em}.btn-primary{background:#286178}.btn-primary:hover{background:#214c60}
+.section{padding:clamp(4rem,8vw,7.25rem) 0}.section-title{text-align:left;font-size:clamp(2rem,4vw,3rem);font-weight:650;letter-spacing:-.035em;max-width:800px}.section-title::after{margin:1rem 0 0;height:2px}.section-subtitle{text-align:left;margin:0 0 2.75rem;max-width:740px}.section-label{color:#286178;letter-spacing:.14em;font-size:.76rem;display:block;margin-bottom:1rem}
+.about-layout{gap:clamp(2rem,5vw,5.5rem)}.about-image-wrap{border-radius:3px}.about-content h2{font-weight:650}.approach-band{background:#172b38;padding:2rem 0}
+#services .grid{gap:0;border-top:1px solid #d5dfe2;border-left:1px solid #d5dfe2}#services .card{min-height:300px;display:flex;flex-direction:column;align-items:flex-start;text-align:left;padding:2rem 1.8rem;border:0;border-right:1px solid #d5dfe2;border-bottom:1px solid #d5dfe2;border-radius:0;box-shadow:none;transform:none;transition:background .2s ease}#services .card:hover{background:#f4f7f7;transform:none;box-shadow:none}#services .card::before,#services .card::after{display:none}#services .card-icon{margin:0 0 1.15rem;border:0;background:transparent;color:#286178;border-radius:0;width:44px;height:44px;justify-content:flex-start}#services .card:hover .card-icon{background:transparent;color:#286178;transform:none}
+#services .card h3{font-size:1.17rem;line-height:1.35;font-weight:650;margin-bottom:.75rem}#services .card p{font-size:.95rem;line-height:1.65}#services .card .service-detail{color:#286178;font-size:.82rem;margin:.9rem 0 1rem}.service-link{margin-top:auto;font-size:.86rem;font-weight:650;color:#234d60;text-decoration:none;border-bottom:1px solid #8eb3bf;padding-bottom:.2rem}.service-link::after{content:" ↗";font-size:.9em}
+.section-alt{background:#f3f5f4}.projects-header{text-align:left}.projects-header .section-title,.projects-header .section-subtitle{text-align:left;margin-left:0}.project-filters{justify-content:flex-start;gap:.45rem;flex-wrap:wrap;margin-bottom:2.5rem}.filter-btn{border-radius:3px;box-shadow:none;font-weight:500;min-height:44px}.filter-btn.active{background:#172b38;border-color:#172b38;color:#fff}.projects-grid{gap:2.5rem 1.75rem}.project-image{border-radius:3px;box-shadow:none;aspect-ratio:16/10}.project-info{padding:.95rem 0;border-bottom:1px solid #d6dfe1}.project-info h3{font-weight:650}.project-category{letter-spacing:.06em}.project-overlay span{border-radius:3px}
+.process-section{background:#fff}.process-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2rem;margin-top:3rem}.process-grid article{border-top:2px solid #b9c9cf;padding:1.5rem 0}.step-index{display:block;color:#286178;font-size:.78rem;letter-spacing:.15em;font-weight:700;margin-bottom:.85rem}.process-grid h3,.audience-grid h3{font-size:1.18rem;line-height:1.35;margin-bottom:.65rem;color:#172b38}.process-grid p,.audience-grid p{font-size:.97rem;color:#515e65}
+.audience-section{background:#172b38;color:white}.audience-section .section-label,.audience-section .step-index{color:#b0d1db}.audience-section .section-title,.audience-grid h3{color:#fff}.audience-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.5rem;margin-top:2.75rem}.audience-grid article{border-top:1px solid #ffffff45;padding:1.4rem 0}.audience-grid p{color:#d7e1e5}
+.quote-layout{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(2rem,6vw,5rem);align-items:start}.quote-intro{padding-top:1rem}.quote-intro .section-subtitle{margin-bottom:1.5rem}.quote-contact{display:block;width:fit-content;color:#286178;font-weight:650;font-size:1.06rem;margin:.5rem 0;overflow-wrap:anywhere}.quote-emailhelp{color:#515e65;margin-top:1.25rem;font-size:.93rem}.quote-form{padding:clamp(1.25rem,3vw,2.1rem);border:1px solid #d5dfe2;box-shadow:none;border-radius:3px}.form-group input,.form-group select,.form-group textarea{border-radius:3px}.form-row .form-group{min-width:0}.form-privacy{font-size:.8rem;color:#515e65;margin-bottom:1.1rem}.contact-item{border-radius:3px;box-shadow:none}.site-footer{background:#10232f}
+@media(max-width:900px){.hero{min-height:570px}.audience-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.quote-layout{grid-template-columns:1fr;gap:2rem}#services .card{padding:1.5rem}.nav{gap:1rem}}
+@media(max-width:680px){:root{--header-height:74px}.hero{min-height:0;background-image:linear-gradient(90deg,rgba(10,26,36,.91),rgba(10,26,36,.66)),url("https://raw.githubusercontent.com/ikonst04/statikwn-website/statikwn-v2-preview/gallery/1%20-%20Apartment%20Buildings/multi-storey-block.jpg");background-position:center}.hero-inner{padding-block:4.7rem 3.2rem}.hero h1{font-size:clamp(2.3rem,9vw,3rem)}.hero-kicker{font-size:.67rem}.hero-actions{align-items:stretch}.section-title{font-size:2rem}.process-grid,.audience-grid{grid-template-columns:1fr;gap:.5rem;margin-top:1.75rem}#services .grid{grid-template-columns:1fr}#services .card{min-height:0;padding:1.5rem}.project-filters{gap:.4rem}.filter-btn{font-size:.78rem;padding:.45rem .65rem;white-space:normal;text-align:left}.quote-intro{padding-top:0}.nav:not(.open){visibility:hidden}.nav.open{visibility:visible}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
+</style>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
+  <link rel="icon" type="image/png" href="https://raw.githubusercontent.com/ikonst04/statikwn-website/statikwn-v2-preview/images/icon.png" />
+</head>
+<body>
+
+  <!-- HEADER / NAV -->
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="#home" class="brand"><img src="https://raw.githubusercontent.com/ikonst04/statikwn-website/statikwn-v2-preview/images/logo.png" alt="STATIKΩΝ" class="brand-logo" /></a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav" aria-label="Κύρια πλοήγηση">
+        <a href="#about" data-i18n="nav.about">Σχετικά</a>
+        <a href="#services" data-i18n="nav.services">Υπηρεσίες</a>
+        <a href="#portfolio" data-i18n="nav.portfolio">Έργα</a>
+        <a href="#quote" data-i18n="nav.quote">Ζητήστε Προσφορά</a>
+        <a href="#contact" data-i18n="nav.contact">Επικοινωνία</a>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn" data-lang="el">ΕΛ</button>
+          <span class="lang-sep">/</span>
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="container hero-inner">
+      <span class="hero-kicker" data-i18n="hero.kicker">ΣΤΑΤΙΚΗ ΜΗΧΑΝΙΚΗ · ΚΥΠΡΟΣ</span>
+      <h1 data-i18n-html="hero.title">Σχεδιασμός με ακρίβεια.<br />Κατασκευές με ασφάλεια.</h1>
+      <p data-i18n="hero.subtitle">Στατικές και αντισεισμικές μελέτες, ενίσχυση υφιστάμενων κατασκευών και τεχνική υποστήριξη από τον σχεδιασμό έως το εργοτάξιο.</p>
+      <div class="hero-actions">
+        <a href="#quote" class="btn btn-primary" data-i18n="hero.cta1">Ζητήστε Προσφορά</a>
+        <a href="#portfolio" class="btn btn-outline" data-i18n="hero.cta2">Δείτε τα Έργα</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT / WORKING APPROACH -->
+  <section class="section about-section" id="about" aria-labelledby="aboutTitle">
+    <div class="container about-layout">
+      <div class="about-image-wrap">
+        <img class="about-image" src="https://raw.githubusercontent.com/ikonst04/statikwn-website/statikwn-v2-preview/gallery/1%20-%20Apartment%20Buildings/multi-storey-block.jpg" alt="Σύγχρονο κτίριο οπλισμένου σκυροδέματος" data-i18n-alt="about.imageAlt" loading="lazy" decoding="async" />
+      </div>
+      <div class="about-content">
+        <span class="section-label" data-i18n="about.kicker">Η ΠΡΟΣΕΓΓΙΣΗ ΜΑΣ</span>
+        <h2 id="aboutTitle" data-i18n="about.title">Μηχανική με ουσία, από τη μελέτη έως την εφαρμογή.</h2>
+        <p data-i18n="about.lead">Στο STATIKΩΝ προσεγγίζουμε κάθε έργο με έμφαση στη δομική ασφάλεια, την τεχνική τεκμηρίωση και τη συνεργασία με τους εμπλεκόμενους μελετητές και κατασκευαστές.</p>
+        <p data-i18n="about.text">Στόχος μας είναι οι σαφείς, εφαρμόσιμες λύσεις, με συνέπεια στη μελέτη, στις επιμετρήσεις και στην τεχνική υποστήριξη του έργου.</p>
+        <a href="#services" class="text-link" data-i18n="about.link">Γνωρίστε τις υπηρεσίες μας</a>
+      </div>
+    </div>
+  </section>
+  <section class="approach-band" data-i18n-aria="approach.aria" aria-label="Αρχές εργασίας">
+    <div class="container approach-grid">
+      <div class="approach-item"><span class="approach-number">01</span><div><h3 data-i18n="approach.one.title">Τεχνική ακρίβεια</h3><p data-i18n="approach.one.desc">Αναλυτική προσέγγιση και σαφής τεκμηρίωση.</p></div></div>
+      <div class="approach-item"><span class="approach-number">02</span><div><h3 data-i18n="approach.two.title">Κατασκευασιμότητα</h3><p data-i18n="approach.two.desc">Λύσεις με γνώμονα την πραγματική εφαρμογή.</p></div></div>
+      <div class="approach-item"><span class="approach-number">03</span><div><h3 data-i18n="approach.three.title">Συνεργασία</h3><p data-i18n="approach.three.desc">Συντονισμός μελετών και τεχνική επικοινωνία.</p></div></div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="section" id="services">
+    <div class="container">
+      <span class="section-label" data-i18n="services.kicker">ΤΟ ΑΝΤΙΚΕΙΜΕΝΟ ΜΑΣ</span>
+      <h2 class="section-title" data-i18n="services.title">Υπηρεσίες</h2>
+      <p class="section-subtitle" data-i18n="services.subtitle">Τεχνικές υπηρεσίες με έμφαση στην ασφάλεια, την αξιοπιστία και την πρακτική εφαρμογή στο εργοτάξιο.</p>
+      <div class="grid grid-3">
+        <div class="card">
+          <div class="card-icon"><i class="fa-solid fa-compass-drafting" aria-hidden="true"></i></div>
+          <h3 data-i18n="svc.struct.title">Στατικές & Αντισεισμικές Μελέτες</h3>
+          <p data-i18n="svc.struct.desc">Στατική ανάλυση και σχεδιασμός νέων κατασκευών από οπλισμένο σκυρόδεμα, χάλυβα και άλλα δομικά υλικά.</p>
+          <p class="service-detail" data-i18n="service.struct.detail">Στατικά μοντέλα · Υπολογισμοί · Κατασκευαστικά σχέδια</p>
+          <a class="service-link" href="#quote" data-service="structural-design" data-i18n="service.cta">Συζητήστε το έργο σας</a>
+        </div>
+        <div class="card">
+          <div class="card-icon"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i></div>
+          <h3 data-i18n="svc.renov.title">Στατική & Αντισεισμική Αναβάθμιση</h3>
+          <p data-i18n="svc.renov.desc">Αξιολόγηση στατικής επάρκειας, διερεύνηση δομικών βλαβών και σχεδιασμός επεμβάσεων ενίσχυσης υφιστάμενων κατασκευών.</p>
+          <p class="service-detail" data-i18n="service.renov.detail">Αποτίμηση · Διερεύνηση βλαβών · Μελέτη ενίσχυσης</p>
+          <a class="service-link" href="#quote" data-service="structural-upgrading" data-i18n="service.cta">Συζητήστε το έργο σας</a>
+        </div>
+        <div class="card">
+          <div class="card-icon"><i class="fa-solid fa-ruler-combined" aria-hidden="true"></i></div>
+          <h3 data-i18n="svc.inspect.title">Επιμετρήσεις & Δελτία Ποσοτήτων</h3>
+          <p data-i18n="svc.inspect.desc">Αναλυτικές επιμετρήσεις οικοδομικών εργασιών και σύνταξη Δελτίων Ποσοτήτων (BoQ) για κοστολόγηση και δημοπράτηση έργων.</p>
+          <p class="service-detail" data-i18n="service.inspect.detail">Επιμετρήσεις · BoQ · Τεκμηρίωση ποσοτήτων</p>
+          <a class="service-link" href="#quote" data-service="quantity-surveying" data-i18n="service.cta">Συζητήστε το έργο σας</a>
+        </div>
+        <div class="card">
+          <div class="card-icon"><i class="fa-solid fa-list-ol" aria-hidden="true"></i></div>
+          <h3 data-i18n="svc.consult.title">Πίνακες Κοπής & Κάμψης Οπλισμού</h3>
+          <p data-i18n="svc.consult.desc">Σύνταξη πινάκων κοπής και διαμόρφωσης οπλισμού (BBS) με διαστάσεις, σχήματα και ποσότητες ανά δομικό στοιχείο.</p>
+          <p class="service-detail" data-i18n="service.consult.detail">Σχήματα ράβδων · Μήκη κοπής · Ποσότητες</p>
+          <a class="service-link" href="#quote" data-service="bar-bending-schedules" data-i18n="service.cta">Συζητήστε το έργο σας</a>
+        </div>
+        <div class="card">
+          <div class="card-icon"><i class="fa-solid fa-helmet-safety" aria-hidden="true"></i></div>
+          <h3 data-i18n="svc.superv.title">Επίβλεψη & Τεχνικός Έλεγχος Έργων</h3>
+          <p data-i18n="svc.superv.desc">Επιτόπιοι έλεγχοι, παρακολούθηση κατασκευαστικών εργασιών και έλεγχος συμμόρφωσης με σχέδια και προδιαγραφές.</p>
+          <p class="service-detail" data-i18n="service.superv.detail">Αυτοψίες · Έλεγχοι εφαρμογής · Διατακτικά πληρωμής</p>
+          <a class="service-link" href="#quote" data-service="supervision" data-i18n="service.cta">Συζητήστε το έργο σας</a>
+        </div>
+        <div class="card">
+          <div class="card-icon"><i class="fa-solid fa-magnifying-glass-chart" aria-hidden="true"></i></div>
+          <h3 data-i18n="svc.permit.title">Οπτικοί Έλεγχοι & Τεχνικές Εκθέσεις</h3>
+          <p data-i18n="svc.permit.desc">Αυτοψίες, καταγραφή φθορών και βλαβών, προκαταρκτική τεχνική αξιολόγηση και σύνταξη τεχνικών εκθέσεων.</p>
+          <p class="service-detail" data-i18n="service.permit.detail">Καταγραφή βλαβών · Τεχνικές εκθέσεις</p>
+          <a class="service-link" href="#quote" data-service="visual-inspection" data-i18n="service.cta">Συζητήστε το έργο σας</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO -->
+  <section class="section section-alt projects-section" id="portfolio">
+    <div class="container">
+
+      <div class="projects-header">
+        <span class="section-label" data-i18n="portfolio.label">PORTFOLIO</span>
+        <h2 class="section-title" data-i18n="portfolio.title">Επιλεγμένα Έργα</h2>
+        <p class="section-subtitle" data-i18n="portfolio.subtitle">
+          Μια επιλογή από στατικές μελέτες, αποτιμήσεις, ενισχύσεις και υπηρεσίες επιμέτρησης.
+        </p>
+      </div>
+
+      <!-- PROJECT FILTERS -->
+      <div class="project-filters" id="projectFilters">
+        <button class="filter-btn active" type="button" data-filter="all" data-i18n="portfolio.filter.all">Όλα</button>
+        <button class="filter-btn" type="button" data-filter="building" data-i18n="portfolio.filter.building">Οικοδομικά Έργα</button>
+        <button class="filter-btn" type="button" data-filter="technical" data-i18n="portfolio.filter.technical">Τεχνικά Έργα</button>
+        <button class="filter-btn" type="button" data-filter="strengthening" data-i18n="portfolio.filter.strengthening">Στατική & Αντισεισμική Αναβάθμιση</button>
+        <button class="filter-btn" type="button" data-filter="qs" data-i18n="portfolio.filter.qs">Επιμετρήσεις & Δελτία Ποσοτήτων</button>
+        <button class="filter-btn" type="button" data-filter="bbs" data-i18n="portfolio.filter.bbs">Πίνακες Κοπής Οπλισμού</button>
+        <button class="filter-btn" type="button" data-filter="inspection" data-i18n="portfolio.filter.inspection">Οπτικοί Έλεγχοι & Τεχνικές Εκθέσεις</button>
+      </div>
+
+      <!-- Cards are still generated dynamically by script.js -->
+      <div class="projects-grid gallery-groups" id="galleryGroups"></div>
+      <p class="gallery-empty" id="galleryEmpty" data-i18n="portfolio.empty" hidden>Δεν υπάρχουν ακόμη δημοσιευμένα έργα σε αυτή την κατηγορία.</p>
+
+    </div>
+  </section>
+
+  <section class="section process-section" id="process"><div class="container"><span class="section-label" data-i18n="process.kicker">ΠΩΣ ΕΡΓΑΖΟΜΑΣΤΕ</span><h2 class="section-title" data-i18n="process.title">Από την πρώτη συνάντηση έως την εφαρμογή.</h2><div class="process-grid"><article><span class="step-index">01</span><h3 data-i18n="process.one.title">Κατανόηση του έργου</h3><p data-i18n="process.one.text">Καταγραφή απαιτήσεων, διαθέσιμων σχεδίων και αντικειμένου ανάθεσης.</p></article><article><span class="step-index">02</span><h3 data-i18n="process.two.title">Μελέτη &amp; συντονισμός</h3><p data-i18n="process.two.text">Ανάπτυξη τεχνικών λύσεων σε συνεργασία με τους εμπλεκόμενους μελετητές.</p></article><article><span class="step-index">03</span><h3 data-i18n="process.three.title">Τεκμηρίωση &amp; παράδοση</h3><p data-i18n="process.three.text">Παράδοση συμφωνημένων σχεδίων, υπολογισμών ή τεχνικών εγγράφων.</p></article></div></div></section>
+  <section class="section audience-section" id="collaboration"><div class="container"><span class="section-label" data-i18n="audience.kicker">ΣΥΝΕΡΓΑΣΙΕΣ</span><h2 class="section-title" data-i18n="audience.title">Τεχνικός συνεργάτης για κάθε στάδιο του έργου.</h2><div class="audience-grid"><article><span class="step-index">01</span><h3 data-i18n="audience.arch.title">Αρχιτέκτονες &amp; Μελετητές</h3><p data-i18n="audience.arch.text">Στατική μελέτη, συντονισμός και λύσεις συμβατές με την αρχιτεκτονική.</p></article><article><span class="step-index">02</span><h3 data-i18n="audience.dev.title">Developers &amp; Επενδυτές</h3><p data-i18n="audience.dev.text">Τεχνική υποστήριξη ανάπτυξης, κατασκευασιμότητα και τεκμηρίωση ποσοτήτων.</p></article><article><span class="step-index">03</span><h3 data-i18n="audience.contract.title">Εργοληπτικές Εταιρείες</h3><p data-i18n="audience.contract.text">Επιμετρήσεις, πίνακες κοπής οπλισμού και υποστήριξη στο εργοτάξιο.</p></article><article><span class="step-index">04</span><h3 data-i18n="audience.owner.title">Ιδιοκτήτες Ακινήτων</h3><p data-i18n="audience.owner.text">Μελέτες νέων κατασκευών, αξιολόγηση υφιστάμενων κτιρίων και τεχνικές εκθέσεις.</p></article></div></div></section>
+  <!-- QUOTE FORM -->
+  <section class="section" id="quote">
+    <div class="container quote-layout"><div class="quote-intro"><span class="section-label" data-i18n="quote.kicker">ΕΠΙΚΟΙΝΩΝΗΣΤΕ ΜΑΖΙ ΜΑΣ</span><h2 class="section-title" data-i18n="quote.title">Ας συζητήσουμε το έργο σας.</h2><p class="section-subtitle" data-i18n="quote.subtitle">Περιγράψτε τις ανάγκες σας ώστε να καθορίσουμε το κατάλληλο αντικείμενο και να σας ετοιμάσουμε προσφορά.</p><a class="quote-contact" href="tel:+35796329117">+357 96329117</a><a class="quote-contact" href="mailto:info@statikwn.com.cy">info@statikwn.com.cy</a><p class="quote-emailhelp" data-i18n="quote.emailhelp">Για σχέδια και συνοδευτικά έγγραφα, στείλτε μας email.</p></div>
+
+      <!-- IMPORTANT: replace the action URL with your own Formspree endpoint (see hosting notes) -->
+      <form class="quote-form" id="quoteForm" action="https://formspree.io/f/xkolbvpj" method="POST">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name" data-i18n="form.name">Ονοματεπώνυμο *</label>
+            <input type="text" id="name" name="name" required />
+          </div>
+          <div class="form-group">
+            <label for="email" data-i18n="form.email">Email *</label>
+            <input type="email" id="email" name="email" required />
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="phone" data-i18n="form.phone">Τηλέφωνο</label>
+            <input type="tel" id="phone" name="phone" />
+          </div>
+          <div class="form-group">
+            <label for="project-type" data-i18n="form.ptype">Τύπος Έργου</label>
+            <select id="project-type" name="project-type">
+              <option value="" data-i18n="form.select">Επιλέξτε…</option>
+              <option value="structural-design" data-i18n="form.opt.struct">Στατικές & Αντισεισμικές Μελέτες</option>
+              <option value="structural-upgrading" data-i18n="form.opt.renov">Στατική & Αντισεισμική Αναβάθμιση</option>
+              <option value="quantity-surveying" data-i18n="form.opt.boq">Επιμετρήσεις & Δελτία Ποσοτήτων</option>
+              <option value="bar-bending-schedules" data-i18n="form.opt.bbs">Πίνακες Κοπής & Κάμψης Οπλισμού</option>
+              <option value="supervision" data-i18n="form.opt.supervision">Επίβλεψη & Τεχνικός Έλεγχος Έργων</option>
+              <option value="visual-inspection" data-i18n="form.opt.inspect">Οπτικοί Έλεγχοι & Τεχνικές Εκθέσεις</option>
+              <option value="other" data-i18n="form.opt.other">Άλλο</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-row"><div class="form-group"><label for="location" data-i18n="form.location">Τοποθεσία έργου</label><input id="location" name="location" type="text" /></div><div class="form-group"><label for="company" data-i18n="form.company">Εταιρεία (προαιρετικά)</label><input id="company" name="company" type="text" autocomplete="organization" /></div></div>
+        <div class="form-group">
+          <label for="message" data-i18n="form.details">Λεπτομέρειες Έργου *</label>
+          <textarea id="message" name="message" rows="5" required
+            data-i18n-placeholder="form.details.ph"
+            placeholder="Περιγράψτε το έργο σας, την τοποθεσία, το αντικείμενο και το χρονοδιάγραμμα…"></textarea>
+        </div>
+        <p class="form-privacy" data-i18n="form.privacy">Τα στοιχεία σας χρησιμοποιούνται για την επικοινωνία σχετικά με το αίτημά σας. Μην συμπεριλαμβάνετε ευαίσθητα προσωπικά δεδομένα.</p>
+        <button type="submit" class="btn btn-primary btn-block" data-i18n="form.submit">Αποστολή Αιτήματος</button>
+        <p class="form-note" id="formNote" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section section-alt" id="contact">
+    <div class="container">
+      <h2 class="section-title" data-i18n="contact.title">Επικοινωνία</h2>
+      <div class="grid grid-3 contact-grid">
+        <div class="contact-item">
+          <h3 data-i18n="contact.email">Email</h3>
+          <p><a href="mailto:info@statikwn.com.cy">info@statikwn.com.cy</a></p>
+        </div>
+        <div class="contact-item">
+          <h3 data-i18n="contact.phone">Τηλέφωνο</h3>
+          <p><a href="tel:+35796329117">+357 96329117</a></p>
+        </div>
+        <div class="contact-item">
+          <h3 data-i18n="contact.office">Γραφείο</h3>
+          <p><span data-i18n="contact.addr1">Ιωνίας 3, 8016</span><br /><span data-i18n="contact.addr2">Πάφος, Κύπρος</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <img src="https://raw.githubusercontent.com/ikonst04/statikwn-website/statikwn-v2-preview/images/logo.png" alt="STATIKΩΝ" class="footer-logo" />
+      <p data-i18n="footer.tagline">Υπηρεσίες Πολιτικού Μηχανικού & Στατικών Μελετών</p>
+      <p class="footer-copy" id="footerCopy"></p>
+    </div>
+  </footer>
+
+  <!-- PORTFOLIO PROJECT MODAL (built/controlled by script.js) -->
+  <div class="project-modal" id="projectModal" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="modal-overlay" id="modalOverlay"></div>
+
+    <div class="modal-content" role="document">
+      <button class="modal-close" id="modalClose" type="button" aria-label="Close">&times;</button>
+
+      <div class="modal-project-head">
+        <span class="project-category" id="modalCategory"></span>
+        <h3 class="modal-project-title" id="modalTitle"></h3>
+        <p class="modal-location" id="modalLocation"></p>
+      </div>
+
+      <div class="modal-gallery">
+        <div class="modal-stage">
+          <button class="modal-nav modal-prev" id="modalPrev" type="button" aria-label="Previous">&#8249;</button>
+          <img class="modal-project-image" id="modalImage" src="" alt="" />
+          <button class="modal-nav modal-next" id="modalNext" type="button" aria-label="Next">&#8250;</button>
+        </div>
+        <div class="modal-thumbs" id="modalThumbs"></div>
+      </div>
+
+      <div class="project-description">
+        <h4 data-i18n="portfolio.overview">Περιγραφή Έργου</h4>
+        <p id="modalDescription"></p>
+
+        <h4 data-i18n="portfolio.services">Υπηρεσίες</h4>
+        <p id="modalServices"></p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+// Mobile menu toggle
+const navToggle = document.getElementById('navToggle');
+const nav = document.getElementById('nav');
+
+navToggle.addEventListener('click', () => {
+  const open = nav.classList.toggle('open');
+  navToggle.setAttribute('aria-expanded', open);
+});
+
+// Close menu when a nav link is clicked
+nav.querySelectorAll('a').forEach(link => {
+  link.addEventListener('click', () => {
+    nav.classList.remove('open');
+    navToggle.setAttribute('aria-expanded', 'false');
+  });
+});
+
+
+/* ------------------------------------------------------------------ */
+/*  i18n — Greek (default) / English                                  */
+/* ------------------------------------------------------------------ */
+
+const translations = {
+  el: {
+    'meta.title': 'STATIKΩΝ — Στατικές & Αντισεισμικές Μελέτες',
+    'meta.desc': 'STATIKΩΝ: στατικές και αντισεισμικές μελέτες, ενισχύσεις, επιμετρήσεις, δελτία ποσοτήτων, πίνακες κοπής οπλισμού και τεχνικοί έλεγχοι στην Κύπρο.',
+
+    'nav.services': 'Υπηρεσίες',
+    'nav.about': 'Σχετικά',
+    'about.kicker': 'Η ΠΡΟΣΕΓΓΙΣΗ ΜΑΣ',
+    'about.title': 'Μηχανική με ουσία, από τη μελέτη έως την εφαρμογή.',
+    'about.lead': 'Στο STATIKΩΝ προσεγγίζουμε κάθε έργο με έμφαση στη δομική ασφάλεια, την τεχνική τεκμηρίωση και τη συνεργασία με τους εμπλεκόμενους μελετητές και κατασκευαστές.',
+    'about.text': 'Στόχος μας είναι οι σαφείς, εφαρμόσιμες λύσεις, με συνέπεια στη μελέτη, στις επιμετρήσεις και στην τεχνική υποστήριξη του έργου.',
+    'about.link': 'Γνωρίστε τις υπηρεσίες μας',
+    'about.imageAlt': 'Σύγχρονο κτίριο οπλισμένου σκυροδέματος',
+    'approach.aria': 'Αρχές εργασίας',
+    'approach.one.title': 'Τεχνική ακρίβεια',
+    'approach.one.desc': 'Αναλυτική προσέγγιση και σαφής τεκμηρίωση.',
+    'approach.two.title': 'Κατασκευασιμότητα',
+    'approach.two.desc': 'Λύσεις με γνώμονα την πραγματική εφαρμογή.',
+    'approach.three.title': 'Συνεργασία',
+    'approach.three.desc': 'Συντονισμός μελετών και τεχνική επικοινωνία.',
+    'portfolio.empty': 'Δεν υπάρχουν ακόμη δημοσιευμένα έργα σε αυτή την κατηγορία.',
+    'nav.portfolio': 'Έργα',
+    'nav.quote': 'Ζητήστε Προσφορά',
+    'nav.contact': 'Επικοινωνία',
+
+    'hero.title': 'Σχεδιάζουμε με ακρίβεια.<br />Ενισχύουμε με γνώση.',
+    'hero.subtitle': 'Η STATIKΩΝ παρέχει στατικές και αντισεισμικές μελέτες, στατική αναβάθμιση, επιμετρήσεις και δελτία ποσοτήτων, πίνακες κοπής οπλισμού και τεχνική υποστήριξη έργων στην Κύπρο.',
+    'hero.cta1': 'Ζητήστε Προσφορά',
+    'hero.cta2': 'Δείτε τα Έργα',
+
+    'services.title': 'Υπηρεσίες',
+    'services.subtitle': 'Τεχνικές υπηρεσίες με έμφαση στην ασφάλεια, την αξιοπιστία και την πρακτική εφαρμογή στο εργοτάξιο.',
+
+    'svc.struct.title': 'Στατικές & Αντισεισμικές Μελέτες',
+    'svc.struct.desc': 'Στατική ανάλυση και σχεδιασμός νέων κατασκευών από οπλισμένο σκυρόδεμα, χάλυβα και άλλα δομικά υλικά.',
+
+    'svc.consult.title': 'Πίνακες Κοπής & Κάμψης Οπλισμού',
+    'svc.consult.desc': 'Σύνταξη πινάκων κοπής και διαμόρφωσης οπλισμού (BBS) με διαστάσεις, σχήματα και ποσότητες ανά δομικό στοιχείο.',
+
+    'svc.superv.title': 'Επίβλεψη & Τεχνικός Έλεγχος Έργων',
+    'svc.superv.desc': 'Επιτόπιοι έλεγχοι, παρακολούθηση κατασκευαστικών εργασιών και έλεγχος συμμόρφωσης με σχέδια και προδιαγραφές.',
+
+    'svc.inspect.title': 'Επιμετρήσεις & Δελτία Ποσοτήτων',
+    'svc.inspect.desc': 'Αναλυτικές επιμετρήσεις οικοδομικών εργασιών και σύνταξη Δελτίων Ποσοτήτων (BoQ) για κοστολόγηση και δημοπράτηση έργων.',
+
+    'svc.permit.title': 'Οπτικοί Έλεγχοι & Τεχνικές Εκθέσεις',
+    'svc.permit.desc': 'Αυτοψίες, καταγραφή φθορών και βλαβών, προκαταρκτική τεχνική αξιολόγηση και σύνταξη τεχνικών εκθέσεων.',
+
+    'svc.renov.title': 'Στατική & Αντισεισμική Αναβάθμιση',
+    'svc.renov.desc': 'Αξιολόγηση στατικής επάρκειας, διερεύνηση δομικών βλαβών και σχεδιασμός επεμβάσεων ενίσχυσης υφιστάμενων κατασκευών.',
+
+    'portfolio.label': 'PORTFOLIO',
+    'portfolio.title': 'Επιλεγμένα Έργα',
+    'portfolio.subtitle': 'Ενδεικτικές εργασίες στατικής και αντισεισμικής μελέτης από το Portfolio μας.',
+
+    'portfolio.filter.all': 'Όλα',
+    'portfolio.filter.building': 'Οικοδομικά Έργα',
+    'portfolio.filter.technical': 'Τεχνικά Έργα',
+    'portfolio.filter.inspection': 'Οπτικοί Έλεγχοι & Τεχνικές Εκθέσεις',
+    'portfolio.filter.residential': 'Οικοδομικά Έργα',
+    'portfolio.filter.existing': 'Υφιστάμενα Κτίρια',
+    'portfolio.filter.strengthening': 'Στατική & Αντισεισμική Αναβάθμιση',
+    'portfolio.filter.qs': 'Επιμετρήσεις & Δελτία Ποσοτήτων',
+    'portfolio.filter.bbs': 'Πίνακες Κοπής Οπλισμού',
+
+    'portfolio.view': 'Προβολή Έργου',
+    'portfolio.overview': 'Περιγραφή Έργου',
+    'portfolio.services': 'Υπηρεσίες',
+
+    'proj.1.title': 'Πολυκατοικία',
+    'proj.1.desc': 'Τριώροφη οικιστική ανάπτυξη με δώμα, ιδιωτικά μπαλκόνια και καλυμμένο χώρο στάθμευσης στο ισόγειο.',
+
+    'proj.2.title': 'Μοντέρνες Διπλοκατοικίες',
+    'proj.2.desc': 'Ζεύγος σύγχρονων διώροφων κατοικιών με γλυπτικές όψεις, πλαισιωμένα ανοίγματα και διαμορφωμένους κήπους.',
+
+    'proj.3.title': 'Πολυώροφη Πολυκατοικία',
+    'proj.3.desc': 'Πολυώροφο κτίριο διαμερισμάτων με προβόλους μπαλκονιών και κομψό κατακόρυφο πυρήνα κυκλοφορίας.',
+
+    'proj.4.title': 'Μονοκατοικία',
+    'proj.4.desc': 'Μονοκατοικία με εμφανές σκυρόδεμα, καμπύλους τοίχους και υαλοστάσια από δάπεδο έως οροφή.',
+
+    'quote.title': 'Ζητήστε Προσφορά',
+    'quote.subtitle': 'Πείτε μας για το έργο σας και θα επικοινωνήσουμε μαζί σας με μια εκτίμηση.',
+
+    'form.name': 'Ονοματεπώνυμο *',
+    'form.email': 'Email *',
+    'form.phone': 'Τηλέφωνο',
+    'form.ptype': 'Τύπος Έργου',
+    'form.select': 'Επιλέξτε…',
+
+    'form.opt.struct': 'Στατικές & Αντισεισμικές Μελέτες',
+    'form.opt.consult': 'Τεχνική Συμβουλευτική',
+    'form.opt.inspect': 'Οπτικοί Έλεγχοι & Τεχνικές Εκθέσεις',
+    'form.opt.renov': 'Στατική & Αντισεισμική Αναβάθμιση',
+    'form.opt.extension': 'Προσθήκη / Επέκταση Υφιστάμενου Κτιρίου',
+    'form.opt.drawings': 'Στατικά Σχέδια / Τεκμηρίωση για Άδεια',
+    'form.opt.boq': 'Επιμετρήσεις & Δελτία Ποσοτήτων',
+    'form.opt.bbs': 'Πίνακες Κοπής & Κάμψης Οπλισμού',
+    'form.opt.supervision': 'Επίβλεψη & Τεχνικός Έλεγχος Έργων',
+    'form.opt.other': 'Άλλο',
+
+    'form.details': 'Λεπτομέρειες Έργου *',
+    'form.details.ph': 'Περιγράψτε το έργο σας, την τοποθεσία, το αντικείμενο και το χρονοδιάγραμμα…',
+    'form.submit': 'Αποστολή Αιτήματος',
+    'form.sending': 'Αποστολή…',
+    'form.success': 'Ευχαριστούμε! Το αίτημά σας στάλθηκε.',
+    'form.error': 'Κάτι πήγε στραβά. Δοκιμάστε ξανά ή στείλτε μας email απευθείας.',
+    'form.neterr': 'Σφάλμα δικτύου. Δοκιμάστε ξανά αργότερα.',
+
+    'contact.title': 'Επικοινωνία',
+    'contact.email': 'Email',
+    'contact.phone': 'Τηλέφωνο',
+    'contact.office': 'Γραφείο',
+    'contact.addr1': 'Ιωνίας 3, 8016',
+    'contact.addr2': 'Πάφος, Κύπρος',
+
+    'footer.tagline': 'Στατικές & Αντισεισμικές Μελέτες | Τεχνικές Υπηρεσίες',
+    'footer.copy': '© {year} STATIKΩΝ. Με την επιφύλαξη παντός δικαιώματος.'
+  },
+
+  en: {
+    'meta.title': 'STATIKΩΝ — Structural & Seismic Engineering',
+    'meta.desc': 'STATIKΩΝ provides structural and seismic design, structural upgrades, quantity take-offs, bills of quantities, bar bending schedules and technical inspections in Cyprus.',
+
+    'nav.services': 'Services',
+    'nav.about': 'About',
+    'about.kicker': 'OUR APPROACH',
+    'about.title': 'Engineering with purpose, from design to construction.',
+    'about.lead': 'At STATIKΩΝ, each project is approached with a focus on structural safety, technical clarity and collaboration with designers and contractors.',
+    'about.text': 'Our aim is to develop clear, practical solutions across structural design, quantity take-offs and technical project support.',
+    'about.link': 'Explore our services',
+    'about.imageAlt': 'Modern reinforced concrete building',
+    'approach.aria': 'Our working principles',
+    'approach.one.title': 'Technical precision',
+    'approach.one.desc': 'Detailed analysis and clear documentation.',
+    'approach.two.title': 'Buildability',
+    'approach.two.desc': 'Practical solutions suited to construction.',
+    'approach.three.title': 'Collaboration',
+    'approach.three.desc': 'Design coordination and technical communication.',
+    'portfolio.empty': 'No projects have been published in this category yet.',
+    'nav.portfolio': 'Portfolio',
+    'nav.quote': 'Get a Quote',
+    'nav.contact': 'Contact',
+
+    'hero.title': 'Precision in design.<br />Confidence in structures.',
+    'hero.subtitle': 'STATIKΩΝ provides structural and seismic design, structural upgrading, quantity take-offs and bills of quantities, bar bending schedules and technical project support across Cyprus.',
+    'hero.cta1': 'Request a Quote',
+    'hero.cta2': 'View Projects',
+
+    'services.title': 'Services',
+    'services.subtitle': 'Technical services focused on safety, reliability, and practical on-site application.',
+
+    'svc.struct.title': 'Structural & Seismic Design',
+    'svc.struct.desc': 'Structural analysis and design of new buildings in reinforced concrete, steel and other structural materials.',
+
+    'svc.consult.title': 'Reinforcement Bar Bending Schedules',
+    'svc.consult.desc': 'Preparation of bar bending schedules (BBS), including bar dimensions, shapes and quantities by structural element.',
+
+    'svc.superv.title': 'Construction Supervision & Technical Inspections',
+    'svc.superv.desc': 'Site inspections, monitoring of construction works and verification of compliance with drawings and specifications.',
+
+    'svc.inspect.title': 'Quantity Take-offs & Bills of Quantities',
+    'svc.inspect.desc': 'Detailed construction quantity take-offs and preparation of Bills of Quantities (BoQ) for cost estimation and tendering.',
+
+    'svc.permit.title': 'Visual Inspections & Technical Reports',
+    'svc.permit.desc': 'On-site visual inspections, recording of defects and damage, preliminary assessments and technical reports.',
+
+    'svc.renov.title': 'Structural & Seismic Upgrading',
+    'svc.renov.desc': 'Structural assessment, investigation of damage and design of strengthening interventions for existing structures.',
+
+    'portfolio.label': 'PORTFOLIO',
+    'portfolio.title': 'Selected Projects',
+    'portfolio.subtitle': 'A selection of structural and seismic design work from our portfolio.',
+
+    'portfolio.filter.all': 'All Projects',
+    'portfolio.filter.building': 'Building Projects',
+    'portfolio.filter.technical': 'Civil Infrastructure Projects',
+    'portfolio.filter.inspection': 'Visual Inspections & Technical Reports',
+    'portfolio.filter.residential': 'Building Projects',
+    'portfolio.filter.existing': 'Existing Structures',
+    'portfolio.filter.strengthening': 'Structural & Seismic Upgrading',
+    'portfolio.filter.qs': 'Quantity Take-offs & Bills of Quantities',
+    'portfolio.filter.bbs': 'Bar Bending Schedules',
+
+    'portfolio.view': 'View Project',
+    'portfolio.overview': 'Project Overview',
+    'portfolio.services': 'Services Provided',
+
+    'proj.1.title': 'Residential Apartment Building',
+    'proj.1.desc': 'Three-storey residential development with rooftop terrace, private balconies, and covered ground-floor parking.',
+
+    'proj.2.title': 'Modern Semi-Detached Houses',
+    'proj.2.desc': 'Pair of contemporary two-storey homes with sculpted façades, framed openings, and landscaped front gardens.',
+
+    'proj.3.title': 'Multi-Storey Apartment Block',
+    'proj.3.desc': 'Multi-storey apartment building with cantilevered balconies and a sleek vertical circulation core.',
+
+    'proj.4.title': 'Detached Villa',
+    'proj.4.desc': 'Single-family villa featuring board-formed concrete, curved walls, and floor-to-ceiling glazing.',
+
+    'quote.title': 'Request a Quote',
+    'quote.subtitle': "Tell us about your project and we'll get back to you with an estimate.",
+
+    'form.name': 'Full Name *',
+    'form.email': 'Email *',
+    'form.phone': 'Phone',
+    'form.ptype': 'Project Type',
+    'form.select': 'Select…',
+
+    'form.opt.struct': 'Structural & Seismic Design',
+    'form.opt.consult': 'Technical Consulting',
+    'form.opt.inspect': 'Visual Inspections & Technical Reports',
+    'form.opt.renov': 'Structural & Seismic Upgrading',
+    'form.opt.extension': 'Addition / Extension of Existing Building',
+    'form.opt.drawings': 'Structural Drawings / Permit Documentation',
+    'form.opt.boq': 'Quantity Take-offs & Bills of Quantities',
+    'form.opt.bbs': 'Reinforcement Bar Bending Schedules',
+    'form.opt.supervision': 'Construction Supervision & Technical Inspections',
+    'form.opt.other': 'Other',
+
+    'form.details': 'Project Details *',
+    'form.details.ph': 'Describe your project, location, scope, and timeline…',
+    'form.submit': 'Send Request',
+    'form.sending': 'Sending…',
+    'form.success': 'Thank you! Your request has been sent.',
+    'form.error': 'Something went wrong. Please try again or email us directly.',
+    'form.neterr': 'Network error. Please try again later.',
+
+    'contact.title': 'Contact',
+    'contact.email': 'Email',
+    'contact.phone': 'Phone',
+    'contact.office': 'Office',
+    'contact.addr1': 'Ionias 3, 8016',
+    'contact.addr2': 'Paphos, Cyprus',
+
+    'footer.tagline': 'Structural & Seismic Engineering | Technical Services',
+    'footer.copy': '© {year} STATIKΩΝ. All rights reserved.'
+  }
+};
+
+
+Object.assign(translations.el, {
+  "hero.kicker": "ΣΤΑΤΙΚΗ ΜΗΧΑΝΙΚΗ · ΚΥΠΡΟΣ",
+  "hero.title": "Σχεδιασμός με ακρίβεια.<br />Κατασκευές με ασφάλεια.",
+  "hero.subtitle": "Στατικές και αντισεισμικές μελέτες, ενίσχυση υφιστάμενων κατασκευών και τεχνική υποστήριξη από τον σχεδιασμό έως το εργοτάξιο.",
+  "services.kicker": "ΤΟ ΑΝΤΙΚΕΙΜΕΝΟ ΜΑΣ",
+  "service.cta": "Συζητήστε το έργο σας",
+  "service.struct.detail": "Στατικά μοντέλα · Υπολογισμοί · Κατασκευαστικά σχέδια",
+  "service.renov.detail": "Αποτίμηση · Διερεύνηση βλαβών · Μελέτη ενίσχυσης",
+  "service.inspect.detail": "Επιμετρήσεις · BoQ · Τεκμηρίωση ποσοτήτων",
+  "service.consult.detail": "Σχήματα ράβδων · Μήκη κοπής · Ποσότητες",
+  "service.superv.detail": "Αυτοψίες · Έλεγχοι εφαρμογής · Διατακτικά πληρωμής",
+  "service.permit.detail": "Καταγραφή βλαβών · Τεχνικές εκθέσεις",
+  "process.kicker": "ΠΩΣ ΕΡΓΑΖΟΜΑΣΤΕ",
+  "process.title": "Από την πρώτη συνάντηση έως την εφαρμογή.",
+  "process.one.title": "Κατανόηση του έργου",
+  "process.one.text": "Καταγραφή απαιτήσεων, διαθέσιμων σχεδίων και αντικειμένου ανάθεσης.",
+  "process.two.title": "Μελέτη & συντονισμός",
+  "process.two.text": "Ανάπτυξη τεχνικών λύσεων σε συνεργασία με τους εμπλεκόμενους μελετητές.",
+  "process.three.title": "Τεκμηρίωση & παράδοση",
+  "process.three.text": "Παράδοση συμφωνημένων σχεδίων, υπολογισμών ή τεχνικών εγγράφων.",
+  "audience.kicker": "ΣΥΝΕΡΓΑΣΙΕΣ",
+  "audience.title": "Τεχνικός συνεργάτης για κάθε στάδιο του έργου.",
+  "audience.arch.title": "Αρχιτέκτονες & Μελετητές",
+  "audience.arch.text": "Στατική μελέτη, συντονισμός και λύσεις συμβατές με την αρχιτεκτονική.",
+  "audience.dev.title": "Developers & Επενδυτές",
+  "audience.dev.text": "Τεχνική υποστήριξη ανάπτυξης, κατασκευασιμότητα και τεκμηρίωση ποσοτήτων.",
+  "audience.contract.title": "Εργοληπτικές Εταιρείες",
+  "audience.contract.text": "Επιμετρήσεις, πίνακες κοπής οπλισμού και υποστήριξη στο εργοτάξιο.",
+  "audience.owner.title": "Ιδιοκτήτες Ακινήτων",
+  "audience.owner.text": "Μελέτες νέων κατασκευών, αξιολόγηση υφιστάμενων κτιρίων και τεχνικές εκθέσεις.",
+  "quote.kicker": "ΕΠΙΚΟΙΝΩΝΗΣΤΕ ΜΑΖΙ ΜΑΣ",
+  "quote.title": "Ας συζητήσουμε το έργο σας.",
+  "quote.subtitle": "Περιγράψτε τις ανάγκες σας ώστε να καθορίσουμε το κατάλληλο αντικείμενο και να σας ετοιμάσουμε προσφορά.",
+  "quote.emailhelp": "Για σχέδια και συνοδευτικά έγγραφα, στείλτε μας email.",
+  "form.location": "Τοποθεσία έργου",
+  "form.company": "Εταιρεία (προαιρετικά)",
+  "form.ptype": "Υπηρεσία που σας ενδιαφέρει",
+  "form.privacy": "Τα στοιχεία σας χρησιμοποιούνται για την επικοινωνία σχετικά με το αίτημά σας. Μην συμπεριλαμβάνετε ευαίσθητα προσωπικά δεδομένα.",
+  "meta.title": "STATIKΩΝ | Στατικές & Αντισεισμικές Μελέτες στην Κύπρο",
+  "meta.desc": "Στατικές και αντισεισμικές μελέτες, ενισχύσεις, επιμετρήσεις, BoQ, BBS και τεχνικοί έλεγχοι έργων στην Κύπρο."
+});
+Object.assign(translations.en, {
+  "hero.kicker": "STRUCTURAL ENGINEERING · CYPRUS",
+  "hero.title": "Precision in design.<br />Confidence in structures.",
+  "hero.subtitle": "Structural and seismic design, strengthening of existing structures and technical support from design through construction.",
+  "services.kicker": "OUR EXPERTISE",
+  "service.cta": "Discuss your project",
+  "service.struct.detail": "Structural models · Calculations · Construction drawings",
+  "service.renov.detail": "Assessment · Damage investigation · Strengthening design",
+  "service.inspect.detail": "Quantity take-offs · BoQ · Quantity documentation",
+  "service.consult.detail": "Bar shapes · Cutting lengths · Quantities",
+  "service.superv.detail": "Site visits · Construction checks · Payment certification support",
+  "service.permit.detail": "Defect records · Technical reports",
+  "process.kicker": "HOW WE WORK",
+  "process.title": "From the first discussion to construction.",
+  "process.one.title": "Understand the project",
+  "process.one.text": "Review of requirements, available drawings and scope.",
+  "process.two.title": "Design & coordination",
+  "process.two.text": "Development of technical solutions in coordination with the design team.",
+  "process.three.title": "Documentation & delivery",
+  "process.three.text": "Delivery of agreed drawings, calculations or technical documents.",
+  "audience.kicker": "COLLABORATION",
+  "audience.title": "A technical partner at every project stage.",
+  "audience.arch.title": "Architects & Consultants",
+  "audience.arch.text": "Structural design, coordination and solutions aligned with architecture.",
+  "audience.dev.title": "Developers & Investors",
+  "audience.dev.text": "Development support, buildability and quantity documentation.",
+  "audience.contract.title": "Contractors",
+  "audience.contract.text": "Quantity take-offs, bar bending schedules and site support.",
+  "audience.owner.title": "Property Owners",
+  "audience.owner.text": "New-build design, existing building assessments and technical reports.",
+  "quote.kicker": "GET IN TOUCH",
+  "quote.title": "Let’s discuss your project.",
+  "quote.subtitle": "Tell us what you need so we can define the scope and prepare a quotation.",
+  "quote.emailhelp": "For drawings and supporting documents, please email us directly.",
+  "form.location": "Project location",
+  "form.company": "Company (optional)",
+  "form.ptype": "Service of interest",
+  "form.privacy": "Your information is used to respond to your enquiry. Please do not include sensitive personal information.",
+  "meta.title": "STATIKΩΝ | Structural & Seismic Engineering in Cyprus",
+  "meta.desc": "Structural and seismic design, strengthening, quantity take-offs, BoQ, BBS and technical inspections across Cyprus."
+});
+const SUPPORTED = ['el', 'en'];
+const DEFAULT_LANG = 'el';
+let currentLang = DEFAULT_LANG;
+
+
+// Modules can register here to be re-rendered whenever language changes
+const langListeners = [];
+
+
+function t(key) {
+  const dict = translations[currentLang] || translations[DEFAULT_LANG];
+  return key in dict ? dict[key] : key;
+}
+
+
+function applyLanguage(lang) {
+  if (!SUPPORTED.includes(lang)) lang = DEFAULT_LANG;
+
+  currentLang = lang;
+
+  document.querySelectorAll('[data-i18n]').forEach(el => {
+    el.textContent = t(el.getAttribute('data-i18n'));
+  });
+
+  document.querySelectorAll('[data-i18n-html]').forEach(el => {
+    el.innerHTML = t(el.getAttribute('data-i18n-html'));
+  });
+
+  document.querySelectorAll('[data-i18n-alt]').forEach(el => {
+    el.setAttribute('alt', t(el.getAttribute('data-i18n-alt')));
+  });
+  document.querySelectorAll('[data-i18n-aria]').forEach(el => {
+    el.setAttribute('aria-label', t(el.getAttribute('data-i18n-aria')));
+  });
+
+  document.querySelectorAll('[data-i18n-placeholder]').forEach(el => {
+    el.setAttribute(
+      'placeholder',
+      t(el.getAttribute('data-i18n-placeholder'))
+    );
+  });
+
+  document.documentElement.lang = lang;
+  document.title = t('meta.title');
+
+  const metaDesc = document.querySelector('meta[name="description"]');
+
+  if (metaDesc) {
+    metaDesc.setAttribute('content', t('meta.desc'));
+  }
+
+  const copy = document.getElementById('footerCopy');
+
+  if (copy) {
+    copy.textContent = t('footer.copy')
+      .replace('{year}', new Date().getFullYear());
+  }
+
+  document.querySelectorAll('.lang-btn').forEach(btn => {
+    const isActive = btn.getAttribute('data-lang') === lang;
+
+    btn.classList.toggle('active', isActive);
+    btn.setAttribute('aria-pressed', String(isActive));
+  });
+
+  try {
+    localStorage.setItem('lang', lang);
+  } catch (e) {}
+
+  langListeners.forEach(fn => {
+    try {
+      fn(currentLang);
+    } catch (e) {}
+  });
+}
+
+
+// Language buttons
+document.querySelectorAll('.lang-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    applyLanguage(btn.getAttribute('data-lang'));
+  });
+});
+
+
+// Initial language
+let initial = DEFAULT_LANG;
+
+try {
+  const saved = localStorage.getItem('lang');
+
+  if (saved && SUPPORTED.includes(saved)) {
+    initial = saved;
+  }
+} catch (e) {}
+
+applyLanguage(initial);
+document.querySelectorAll('[data-service]').forEach(link => link.addEventListener('click',()=>{document.getElementById('project-type').value=link.dataset.service;}));
+
+
+
+/* ------------------------------------------------------------------ */
+/*  Quote form                                                        */
+/* ------------------------------------------------------------------ */
+
+const form = document.getElementById('quoteForm');
+const note = document.getElementById('formNote');
+
+form.addEventListener('submit', async (e) => {
+  e.preventDefault();
+  if (document.querySelector('meta[name="robots"][content="noindex, nofollow"]')) {note.textContent=currentLang==='el'?'Δοκιμαστική έκδοση: το αίτημα δεν αποστέλλεται.':'Preview only: this request is not sent.';return;}
+  note.textContent = t('form.sending');
+  note.className = 'form-note';
+
+  try {
+    const res = await fetch(form.action, {
+      method: 'POST',
+      body: new FormData(form),
+      headers: {
+        'Accept': 'application/json'
+      }
+    });
+
+    if (res.ok) {
+      form.reset();
+
+      note.textContent = t('form.success');
+      note.className = 'form-note success';
+
+    } else {
+      note.textContent = t('form.error');
+      note.className = 'form-note error';
+    }
+
+  } catch {
+    note.textContent = t('form.neterr');
+    note.className = 'form-note error';
+  }
+});
+
+
+
+/* ------------------------------------------------------------------ */
+/*  Portfolio: project cards + filters + project modal                */
+/* ------------------------------------------------------------------ */
+
+/*
+Optional fields που μπορείς αργότερα να προσθέσεις στο gallery.json:
+
+"category": "residential",
+
+"categoryLabel": {
+  "el": "Στατική Μελέτη",
+  "en": "Structural Design"
+},
+
+"location": {
+  "el": "Πάφος, Κύπρος",
+  "en": "Paphos, Cyprus"
+},
+
+"description": {
+  "el": "Περιγραφή έργου",
+  "en": "Project description"
+},
+
+"services": {
+  "el": [
+    "Στατική Μελέτη",
+    "Αντισεισμικός Σχεδιασμός"
+  ],
+  "en": [
+    "Structural Design",
+    "Seismic Design"
+  ]
+}
+
+Allowed categories:
+
+residential
+existing
+strengthening
+qs
+*/
+
+
+let galleryGroups = [];
+
+let activeGroup = 0;
+let activeIndex = 0;
+let activeFilter = 'all';
+
+
+const groupsContainer = document.getElementById('galleryGroups');
+const galleryEmpty = document.getElementById('galleryEmpty');
+
+const filterButtons =
+  document.querySelectorAll('.filter-btn');
+
+
+const projectModal =
+  document.getElementById('projectModal');
+
+const modalOverlay =
+  document.getElementById('modalOverlay');
+
+const modalClose =
+  document.getElementById('modalClose');
+
+const modalCategory =
+  document.getElementById('modalCategory');
+
+const modalTitle =
+  document.getElementById('modalTitle');
+
+const modalLocation =
+  document.getElementById('modalLocation');
+
+const modalImage =
+  document.getElementById('modalImage');
+
+const modalDescription =
+  document.getElementById('modalDescription');
+
+const modalServices =
+  document.getElementById('modalServices');
+
+const modalThumbs =
+  document.getElementById('modalThumbs');
+
+const modalPrev =
+  document.getElementById('modalPrev');
+
+const modalNext =
+  document.getElementById('modalNext');
+
+const modalStage =
+  document.querySelector('.modal-stage');
+
+
+
+function tr(obj) {
+
+  if (typeof obj === 'string') {
+    return obj;
+  }
+
+  return (
+    obj &&
+    (obj[currentLang] || obj[DEFAULT_LANG])
+  ) || '';
+}
+
+
+
+function getProjectCategory(group) {
+
+  return String(
+    group.category || 'all'
+  )
+  .toLowerCase()
+  .trim();
+
+}
+
+
+
+function getCategoryLabel(group) {
+
+  if (group.categoryLabel) {
+    return tr(group.categoryLabel);
+  }
+
+  const category = getProjectCategory(group);
+
+  const labels = {
+
+    residential: {
+      el: 'Στατική & Αντισεισμική Μελέτη',
+      en: 'Structural & Seismic Design'
+    },
+    building: {
+      el: 'Οικοδομικά Έργα',
+      en: 'Building Projects'
+    },
+    technical: {
+      el: 'Τεχνικά Έργα',
+      en: 'Civil Infrastructure Projects'
+    },
+    inspection: {
+      el: 'Οπτικοί Έλεγχοι & Τεχνικές Εκθέσεις',
+      en: 'Visual Inspections & Technical Reports'
+    },
+
+    existing: {
+      el: 'Στατική & Αντισεισμική Αναβάθμιση',
+      en: 'Structural & Seismic Upgrading'
+    },
+
+    strengthening: {
+      el: 'Στατική & Αντισεισμική Αναβάθμιση',
+      en: 'Structural & Seismic Upgrading'
+    },
+
+    qs: {
+      el: 'Επιμετρήσεις & Δελτία Ποσοτήτων',
+      en: 'Quantity Take-offs & Bills of Quantities'
+    },
+    bbs: {
+      el: 'Πίνακες Κοπής Οπλισμού',
+      en: 'Bar Bending Schedules'
+    }
+
+  };
+
+  return labels[category]
+    ? tr(labels[category])
+    : '';
+
+}
+
+
+
+function getProjectDescription(group) {
+
+  if (group.description) {
+    return tr(group.description);
+  }
+
+  const firstImage =
+    Array.isArray(group.images)
+      ? group.images[0]
+      : null;
+
+  return firstImage && firstImage.desc
+    ? tr(firstImage.desc)
+    : '';
+
+}
+
+
+
+function getProjectServices(group) {
+
+  if (!group.services) {
+    return '';
+  }
+
+
+  if (Array.isArray(group.services)) {
+    return group.services.join(' · ');
+  }
+
+
+  const translated =
+    group.services[currentLang] ||
+    group.services[DEFAULT_LANG];
+
+
+  if (Array.isArray(translated)) {
+    return translated.join(' · ');
+  }
+
+
+  return translated || '';
+
+}
+
+
+
+function getProjectLocation(group) {
+
+  return group.location
+    ? tr(group.location)
+    : '';
+
+}
+
+
+
+function projectMatchesFilter(group, filter) {
+
+  if (filter === 'all') {
+    return true;
+  }
+
+  const category =
+    getProjectCategory(group);
+
+  const categories = category.split(/\s+/);
+
+  // Preserve existing projects, which use the older "residential" category.
+  if (filter === 'building' && categories.some(item => ['building', 'residential'].includes(item))) return true;
+  // Existing-building assessments belong to Structural & Seismic Upgrading.
+  if (filter === 'strengthening' && categories.includes('existing')) return true;
+  return categories.includes(filter);
+
+}
+
+
+
+async function loadGallery() {
+
+  try {
+
+    const res = {ok:true,json:async()=>[{"id":"apartment-buildings","title":{"el":"Πολυκατοικίες","en":"Apartment Buildings"},"cover":"https://raw.githubusercontent.com/ikonst04/statikwn-website/statikwn-v2-preview/gallery/1%20-%20Apartment%20Buildings/multi-storey-block.jpg","images":[{"src":"https://raw.githubusercontent.com/ikonst04/statikwn-website/statikwn-v2-preview/gallery/1%20-%20Apartment%20Buildings/multi-storey-block.jpg","desc":{"el":"Πολυώροφο κτίριο διαμερισμάτων με προβόλους μπαλκονιών και κομψό κατακόρυφο πυρήνα κυκλοφορίας.","en":"Multi-storey apartment building with cantilevered balconies and a sleek vertical circulation core."}},{"src":"https://raw.githubusercontent.com/ikonst04/statikwn-website/statikwn-v2-preview/gallery/1%20-%20Apartment%20Buildings/three-storey-residential.jpg","desc":{"el":"Τριώροφη οικιστική ανάπτυξη με δώμα, ιδιωτικά μπαλκόνια και καλυμμένο χώρο στάθμευσης στο ισόγειο.","en":"Three-storey residential development with rooftop terrace, private balconies, and covered ground-floor parking."}}],"category":"building","categoryLabel":{"el":"Οικοδομικά Έργα","en":"Building Projects"}},{"id":"semi-detached-houses","title":{"el":"Διώροφη κατοικία από οπλισμένο σκυρόδεμα","en":"Semi-Detached Houses"},"cover":"https://raw.githubusercontent.com/ikonst04/statikwn-website/statikwn-v2-preview/gallery/2%20-%20Semi-Detached%20Houses/semi-detached-pair.jpg","images":[{"src":"https://raw.githubusercontent.com/ikonst04/statikwn-website/statikwn-v2-preview/gallery/2%20-%20Semi-Detached%20Houses/semi-detached-pair.jpg","desc":{"el":"Στατική και αντισεισμική μελέτη σύγχρονης διώροφης κατοικίας από οπλισμένο σκυρόδεμα, σχεδιασμένη σύμφωνα με τους Ευρωκώδικες με έμφαση στη δομική ασφάλεια, την αρχιτεκτονική ελευθερία και τη λειτουργικότητα του χώρου.","en":"Structural and seismic design of a modern two-storey reinforced concrete residence, designed in accordance with the Eurocodes, with emphasis on structural safety, architectural freedom, and functional living spaces."}}],"category":"building","categoryLabel":{"el":"Οικοδομικά Έργα","en":"Building Projects"}},{"id":"detached-villas","title":{"el":"Μονοκατοικίες","en":"Detached Villas"},"cover":"https://raw.githubusercontent.com/ikonst04/statikwn-website/statikwn-v2-preview/gallery/3%20-%20Detached%20Villas/concrete-villa.webp","images":[{"src":"https://raw.githubusercontent.com/ikonst04/statikwn-website/statikwn-v2-preview/gallery/3%20-%20Detached%20Villas/concrete-villa.webp","desc":{"el":"Στατική και αντισεισμική μελέτη σύγχρονης διώροφης κατοικίας από οπλισμένο σκυρόδεμα, σχεδιασμένη σύμφωνα με τους Ευρωκώδικες με έμφαση στην ασφάλεια, τη λειτουργικότητα και τον ορθολογικό δομικό σχεδιασμό.","en":"Structural and seismic design of a modern two-storey reinforced concrete residence, designed in accordance with the Eurocodes, with emphasis on safety, functionality, and rational structural design."}}],"category":"building","categoryLabel":{"el":"Οικοδομικά Έργα","en":"Building Projects"}},{"id":"agios-athanasios-apartment-building","title":{"el":"Πολυκατοικία – Άγιος Αθανάσιος","en":"Agios Athanasios Apartment Building"},"cover":"https://raw.githubusercontent.com/ikonst04/statikwn-website/statikwn-v2-preview/gallery/5%20-%20Agios%20Athanasios%20Apartment%20Building/1.png","images":[{"src":"https://raw.githubusercontent.com/ikonst04/statikwn-website/statikwn-v2-preview/gallery/5%20-%20Agios%20Athanasios%20Apartment%20Building/1.png","desc":{"el":"","en":""}},{"src":"https://raw.githubusercontent.com/ikonst04/statikwn-website/statikwn-v2-preview/gallery/5%20-%20Agios%20Athanasios%20Apartment%20Building/%CE%A3%CF%84%CE%B9%CE%B3%CE%BC%CE%B9%CF%8C%CF%84%CF%85%CF%80%CE%BF%20%CE%BF%CE%B8%CF%8C%CE%BD%CE%B7%CF%82%202026-11-16%20230658.png","desc":{"el":"","en":""}},{"src":"https://raw.githubusercontent.com/ikonst04/statikwn-website/statikwn-v2-preview/gallery/5%20-%20Agios%20Athanasios%20Apartment%20Building/%CE%A3%CF%84%CE%B9%CE%B3%CE%BC%CE%B9%CF%8C%CF%84%CF%85%CF%80%CE%BF%20%CE%BF%CE%B8%CF%8C%CE%BD%CE%B7%CF%82%202026-11-16%20230804.png","desc":{"el":"","en":""}}],"category":"building","categoryLabel":{"el":"Οικοδομικά Έργα","en":"Building Projects"}},{"id":"sia-residence","title":{"el":"Κατοικία – Σια","en":"Sia Residence"},"cover":"https://raw.githubusercontent.com/ikonst04/statikwn-website/statikwn-v2-preview/gallery/6%20-%20Sia%20Residence/%CE%A0%CE%A1%CE%9F%CE%A3%CE%9F%CE%A8%CE%97%20%CE%A4%CE%A1%CE%99%CE%A3%CE%94%CE%99%CE%91%CE%A3%CE%A4%CE%91%CE%A4%CE%9F.jpg","images":[{"src":"https://raw.githubusercontent.com/ikonst04/statikwn-website/statikwn-v2-preview/gallery/6%20-%20Sia%20Residence/%CE%A0%CE%A1%CE%9F%CE%A3%CE%9F%CE%A8%CE%97%20%CE%A4%CE%A1%CE%99%CE%A3%CE%94%CE%99%CE%91%CE%A3%CE%A4%CE%91%CE%A4%CE%9F.jpg","desc":{"el":"","en":""}},{"src":"https://raw.githubusercontent.com/ikonst04/statikwn-website/statikwn-v2-preview/gallery/6%20-%20Sia%20Residence/%CE%A3%CF%84%CE%B9%CE%B3%CE%BC%CE%B9%CF%8C%CF%84%CF%85%CF%80%CE%BF%20%CE%BF%CE%B8%CF%8C%CE%BD%CE%B7%CF%82%202026-11-16%20231416.png","desc":{"el":"","en":""}},{"src":"https://raw.githubusercontent.com/ikonst04/statikwn-website/statikwn-v2-preview/gallery/6%20-%20Sia%20Residence/%CE%A3%CF%84%CE%B9%CE%B3%CE%BC%CE%B9%CF%8C%CF%84%CF%85%CF%80%CE%BF%20%CE%BF%CE%B8%CF%8C%CE%BD%CE%B7%CF%82%202026-11-16%20231501.png","desc":{"el":"","en":""}},{"src":"https://raw.githubusercontent.com/ikonst04/statikwn-website/statikwn-v2-preview/gallery/6%20-%20Sia%20Residence/%CE%A3%CF%84%CE%B9%CE%B3%CE%BC%CE%B9%CF%8C%CF%84%CF%85%CF%80%CE%BF%20%CE%BF%CE%B8%CF%8C%CE%BD%CE%B7%CF%82%202026-11-16%20231552.png","desc":{"el":"","en":""}}],"category":"building","categoryLabel":{"el":"Οικοδομικά Έργα","en":"Building Projects"}},{"id":"agios-athanasios-two-storey-residence","title":{"el":"Διώροφη Κατοικία – Άγιος Αθανάσιος","en":"Agios Athanasios Two Storey Residence"},"cover":"https://raw.githubusercontent.com/ikonst04/statikwn-website/statikwn-v2-preview/gallery/7%20-%20Agios%20Athanasios%20Two%20Storey%20Residence/ext%201.jpg","images":[{"src":"https://raw.githubusercontent.com/ikonst04/statikwn-website/statikwn-v2-preview/gallery/7%20-%20Agios%20Athanasios%20Two%20Storey%20Residence/ext%201.jpg","desc":{"el":"","en":""}},{"src":"https://raw.githubusercontent.com/ikonst04/statikwn-website/statikwn-v2-preview/gallery/7%20-%20Agios%20Athanasios%20Two%20Storey%20Residence/%CE%A3%CF%84%CE%B9%CE%B3%CE%BC%CE%B9%CF%8C%CF%84%CF%85%CF%80%CE%BF%20%CE%BF%CE%B8%CF%8C%CE%BD%CE%B7%CF%82%202026-11-16%20233121.png","desc":{"el":"","en":""}},{"src":"https://raw.githubusercontent.com/ikonst04/statikwn-website/statikwn-v2-preview/gallery/7%20-%20Agios%20Athanasios%20Two%20Storey%20Residence/%CE%A3%CF%84%CE%B9%CE%B3%CE%BC%CE%B9%CF%8C%CF%84%CF%85%CF%80%CE%BF%20%CE%BF%CE%B8%CF%8C%CE%BD%CE%B7%CF%82%202026-11-16%20233212.png","desc":{"el":"","en":""}},{"src":"https://raw.githubusercontent.com/ikonst04/statikwn-website/statikwn-v2-preview/gallery/7%20-%20Agios%20Athanasios%20Two%20Storey%20Residence/%CE%A3%CF%84%CE%B9%CE%B3%CE%BC%CE%B9%CF%8C%CF%84%CF%85%CF%80%CE%BF%20%CE%BF%CE%B8%CF%8C%CE%BD%CE%B7%CF%82%202026-11-16%20233341.png","desc":{"el":"","en":""}}],"category":"building","categoryLabel":{"el":"Οικοδομικά Έργα","en":"Building Projects"}}]};
+
+
+    if (res.ok) {
+
+      galleryGroups =
+        await res.json();
+
+    } else {
+
+      console.warn(
+        'gallery.json not found'
+      );
+
+    }
+
+  } catch (e) {
+
+    console.warn(
+      'Could not load gallery.json:',
+      e
+    );
+
+  }
+
+
+  refreshAvailableFilters();
+  renderGroups();
+
+}
+
+function refreshAvailableFilters() {
+  // All service categories stay visible, even before example projects are published.
+  // Empty categories display a clear message instead of disappearing.
+  filterButtons.forEach(button => {
+    button.hidden = false;
+    button.disabled = false;
+    button.setAttribute('aria-pressed', String((button.dataset.filter || 'all') === activeFilter));
+  });
+}
+
+
+/* --------------------------- */
+/* PROJECT CARDS               */
+/* --------------------------- */
+
+function renderGroups() {
+
+  if (!groupsContainer) {
+    return;
+  }
+
+
+  groupsContainer.innerHTML = '';
+
+
+  const visibleGroups =
+    galleryGroups
+
+      .map(
+        (group, index) => ({
+          group,
+          index
+        })
+      )
+
+      .filter(
+        ({ group }) =>
+          projectMatchesFilter(
+            group,
+            activeFilter
+          )
+      );
+
+
+  if (galleryEmpty) galleryEmpty.hidden = visibleGroups.length > 0;
+
+  visibleGroups.forEach(
+    ({ group, index: gi }) => {
+
+      const card =
+        document.createElement(
+          'article'
+        );
+
+
+      card.className =
+        'project-card';
+
+
+      card.tabIndex = 0;
+
+
+      card.setAttribute(
+        'role',
+        'button'
+      );
+
+
+      card.setAttribute(
+        'aria-label',
+        tr(group.title)
+      );
+
+
+      const cover =
+        group.cover ||
+        (
+          group.images &&
+          group.images[0]
+            ? group.images[0].src
+            : ''
+        );
+
+
+      const categoryLabel =
+        getCategoryLabel(group);
+
+
+      const location =
+        getProjectLocation(group);
+
+
+      card.innerHTML = `
+
+        <div class="project-image">
+
+          <img
+            src="${cover}"
+            alt="${tr(group.title)}"
+            loading="lazy"
+          />
+
+          <div class="project-overlay">
+            <span>
+              ${t('portfolio.view')}
+            </span>
+          </div>
+
+        </div>
+
+
+        <div class="project-info">
+
+          ${
+            categoryLabel
+              ? `
+                <span class="project-category">
+                  ${categoryLabel}
+                </span>
+              `
+              : ''
+          }
+
+          <h3>
+            ${tr(group.title)}
+          </h3>
+
+          ${
+            location
+              ? `
+                <p>
+                  ${location}
+                </p>
+              `
+              : ''
+          }
+
+        </div>
+
+      `;
+
+
+      const open =
+        () => openProject(gi, 0);
+
+
+      card.addEventListener(
+        'click',
+        open
+      );
+
+
+      card.addEventListener(
+        'keydown',
+        (e) => {
+
+          if (
+            e.key === 'Enter' ||
+            e.key === ' '
+          ) {
+
+            e.preventDefault();
+
+            open();
+
+          }
+
+        }
+      );
+
+
+      groupsContainer
+        .appendChild(card);
+
+    }
+  );
+
+}
+
+
+
+/* --------------------------- */
+/* FILTERS                     */
+/* --------------------------- */
+
+filterButtons.forEach(button => {
+
+  button.addEventListener(
+    'click',
+    () => {
+
+      filterButtons.forEach(btn => {
+        btn.classList.remove('active');
+      });
+
+
+      button.classList.add('active');
+
+
+      activeFilter =
+        button.dataset.filter || 'all';
+
+      filterButtons.forEach(btn => {
+        btn.setAttribute('aria-pressed', String((btn.dataset.filter || 'all') === activeFilter));
+      });
+
+      renderGroups();
+
+    }
+  );
+
+});
+
+
+
+/* --------------------------- */
+/* PROJECT MODAL               */
+/* --------------------------- */
+
+function renderProjectModal() {
+
+  if (
+    !projectModal ||
+    !galleryGroups.length
+  ) {
+    return;
+  }
+
+
+  const group =
+    galleryGroups[activeGroup];
+
+
+  if (!group) {
+    return;
+  }
+
+
+  const images =
+    Array.isArray(group.images)
+      ? group.images
+      : [];
+
+
+  const item =
+    images[activeIndex];
+
+
+  const multi =
+    images.length > 1;
+
+
+
+  modalTitle.textContent =
+    tr(group.title);
+
+
+
+  const category =
+    getCategoryLabel(group);
+
+
+  modalCategory.textContent =
+    category;
+
+
+  modalCategory.hidden =
+    !category;
+
+
+
+  const location =
+    getProjectLocation(group);
+
+
+  modalLocation.textContent =
+    location;
+
+
+  modalLocation.hidden =
+    !location;
+
+
+
+  if (item) {
+
+    modalImage.src =
+      item.src;
+
+
+    modalImage.alt =
+      `${tr(group.title)} — ${activeIndex + 1}/${images.length}`;
+
+  } else {
+
+    modalImage.removeAttribute(
+      'src'
+    );
+
+    modalImage.alt = '';
+
+  }
+
+
+
+  const description =
+    getProjectDescription(group);
+
+
+  modalDescription.textContent =
+    description;
+
+
+  const overviewHeading =
+    modalDescription
+      .previousElementSibling;
+
+
+  modalDescription.hidden =
+    !description;
+
+
+  if (overviewHeading) {
+    overviewHeading.hidden =
+      !description;
+  }
+
+
+
+  const services =
+    getProjectServices(group);
+
+
+  modalServices.textContent =
+    services;
+
+
+  const servicesHeading =
+    modalServices
+      .previousElementSibling;
+
+
+  modalServices.hidden =
+    !services;
+
+
+  if (servicesHeading) {
+    servicesHeading.hidden =
+      !services;
+  }
+
+
+
+  modalPrev.hidden =
+    !multi;
+
+
+  modalNext.hidden =
+    !multi;
+
+
+
+  modalThumbs.innerHTML = '';
+
+
+
+  if (multi) {
+
+    images.forEach(
+      (im, i) => {
+
+        const thumb =
+          document.createElement(
+            'img'
+          );
+
+
+        thumb.className =
+          'modal-thumb' +
+          (
+            i === activeIndex
+              ? ' active'
+              : ''
+          );
+
+
+        thumb.src =
+          im.src;
+
+
+        thumb.alt = '';
+
+
+        thumb.loading =
+          'lazy';
+
+
+        thumb.addEventListener(
+          'click',
+          () => {
+
+            activeIndex = i;
+
+            renderProjectModal();
+
+          }
+        );
+
+
+        modalThumbs
+          .appendChild(thumb);
+
+      }
+    );
+
+  }
+
+}
+
+
+
+function openProject(
+  groupIndex,
+  imageIndex = 0
+) {
+
+  if (!projectModal) {
+    return;
+  }
+
+
+  activeGroup =
+    groupIndex;
+
+
+  activeIndex =
+    imageIndex;
+
+
+  renderProjectModal();
+
+
+  projectModal
+    .classList
+    .add('active');
+
+
+  projectModal
+    .setAttribute(
+      'aria-hidden',
+      'false'
+    );
+
+
+  document.body
+    .classList
+    .add('modal-open');
+
+
+  if (modalClose) {
+    modalClose.focus();
+  }
+
+}
+
+
+
+function closeProject() {
+
+  if (!projectModal) {
+    return;
+  }
+
+
+  projectModal
+    .classList
+    .remove('active');
+
+
+  projectModal
+    .setAttribute(
+      'aria-hidden',
+      'true'
+    );
+
+
+  document.body
+    .classList
+    .remove('modal-open');
+
+}
+
+
+
+function stepProject(delta) {
+
+  const group =
+    galleryGroups[activeGroup];
+
+
+  if (
+    !group ||
+    !group.images ||
+    !group.images.length
+  ) {
+    return;
+  }
+
+
+  activeIndex =
+    (
+      activeIndex +
+      delta +
+      group.images.length
+    ) %
+    group.images.length;
+
+
+  renderProjectModal();
+
+}
+
+
+
+if (modalClose) {
+
+  modalClose.addEventListener(
+    'click',
+    closeProject
+  );
+
+}
+
+
+
+if (modalOverlay) {
+
+  modalOverlay.addEventListener(
+    'click',
+    closeProject
+  );
+
+}
+
+
+
+if (modalPrev) {
+
+  modalPrev.addEventListener(
+    'click',
+    () => stepProject(-1)
+  );
+
+}
+
+
+
+if (modalNext) {
+
+  modalNext.addEventListener(
+    'click',
+    () => stepProject(1)
+  );
+
+}
+
+
+
+// Keyboard controls
+document.addEventListener(
+  'keydown',
+  (e) => {
+
+    if (
+      !projectModal ||
+      !projectModal
+        .classList
+        .contains('active')
+    ) {
+      return;
+    }
+
+
+    if (e.key === 'Escape') {
+
+      closeProject();
+
+    } else if (
+      e.key === 'ArrowLeft'
+    ) {
+
+      stepProject(-1);
+
+    } else if (
+      e.key === 'ArrowRight'
+    ) {
+
+      stepProject(1);
+
+    }
+
+  }
+);
+
+
+
+// Swipe support
+let touchX = null;
+
+
+if (modalStage) {
+
+  modalStage.addEventListener(
+    'touchstart',
+    (e) => {
+
+      touchX =
+        e.changedTouches[0]
+          .clientX;
+
+    },
+    {
+      passive: true
+    }
+  );
+
+
+  modalStage.addEventListener(
+    'touchend',
+    (e) => {
+
+      if (touchX === null) {
+        return;
+      }
+
+
+      const dx =
+        e.changedTouches[0]
+          .clientX -
+        touchX;
+
+
+      const group =
+        galleryGroups[activeGroup];
+
+
+      if (
+        Math.abs(dx) > 40 &&
+        group &&
+        group.images &&
+        group.images.length > 1
+      ) {
+
+        stepProject(
+          dx < 0 ? 1 : -1
+        );
+
+      }
+
+
+      touchX = null;
+
+    },
+    {
+      passive: true
+    }
+  );
+
+}
+
+
+
+// Re-render on language change
+langListeners.push(() => {
+
+  renderGroups();
+
+
+  if (
+    projectModal &&
+    projectModal
+      .classList
+      .contains('active')
+  ) {
+
+    renderProjectModal();
+
+  }
+
+});
+
+
+
+// Load gallery
+loadGallery();
+
+</script>
+</body>
+</html>
