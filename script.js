@@ -343,6 +343,8 @@ Object.assign(translations.en, {
   "meta.title": "STATIKΩΝ | Structural & Seismic Engineering in Cyprus",
   "meta.desc": "Structural and seismic design, strengthening, quantity take-offs, BoQ, BBS and technical inspections across Cyprus."
 });
+Object.assign(translations.el, {"portfolio.sub.apartments":"Πολυκατοικίες","portfolio.sub.houses":"Κατοικίες","portfolio.sub.other":"Λοιπά Οικοδομικά Έργα","portfolio.sub.open":"Δείτε τα έργα","portfolio.sub.back":"Πίσω στις κατηγορίες","portfolio.sub.project":"έργο","portfolio.sub.projects":"έργα","portfolio.sub.photo":"φωτογραφία","portfolio.sub.photos":"φωτογραφίες","portfolio.sub.breadcrumb":"Οικοδομικά Έργα","portfolio.imageCaption":"Περιγραφή φωτογραφίας"});
+Object.assign(translations.en, {"portfolio.sub.apartments":"Apartment Buildings","portfolio.sub.houses":"Houses","portfolio.sub.other":"Other Building Projects","portfolio.sub.open":"Explore projects","portfolio.sub.back":"Back to categories","portfolio.sub.project":"project","portfolio.sub.projects":"projects","portfolio.sub.photo":"photo","portfolio.sub.photos":"photos","portfolio.sub.breadcrumb":"Building Projects","portfolio.imageCaption":"Image description"});
 const SUPPORTED = ['el', 'en'];
 const DEFAULT_LANG = 'el';
 let currentLang = DEFAULT_LANG;
@@ -533,6 +535,8 @@ let galleryGroups = [];
 let activeGroup = 0;
 let activeIndex = 0;
 let activeFilter = 'all';
+let activeSubcategory = null;
+let projectReturnFocus = null;
 
 
 const groupsContainer = document.getElementById('galleryGroups');
@@ -799,171 +803,67 @@ function refreshAvailableFilters() {
 /* PROJECT CARDS               */
 /* --------------------------- */
 
-function renderGroups() {
-
-  if (!groupsContainer) {
-    return;
-  }
-
-
-  groupsContainer.innerHTML = '';
-
-
-  const visibleGroups =
-    galleryGroups
-
-      .map(
-        (group, index) => ({
-          group,
-          index
-        })
-      )
-
-      .filter(
-        ({ group }) =>
-          projectMatchesFilter(
-            group,
-            activeFilter
-          )
-      );
-
-
-  if (galleryEmpty) galleryEmpty.hidden = visibleGroups.length > 0;
-
-  visibleGroups.forEach(
-    ({ group, index: gi }) => {
-
-      const card =
-        document.createElement(
-          'article'
-        );
-
-
-      card.className =
-        'project-card';
-
-
-      card.tabIndex = 0;
-
-
-      card.setAttribute(
-        'role',
-        'button'
-      );
-
-
-      card.setAttribute(
-        'aria-label',
-        tr(group.title)
-      );
-
-
-      const cover =
-        group.cover ||
-        (
-          group.images &&
-          group.images[0]
-            ? group.images[0].src
-            : ''
-        );
-
-
-      const categoryLabel =
-        getCategoryLabel(group);
-
-
-      const location =
-        getProjectLocation(group);
-
-
-      card.innerHTML = `
-
-        <div class="project-image">
-
-          <img
-            src="${cover}"
-            alt="${tr(group.title)}"
-            loading="lazy"
-          />
-
-          <div class="project-overlay">
-            <span>
-              ${t('portfolio.view')}
-            </span>
-          </div>
-
-        </div>
-
-
-        <div class="project-info">
-
-          ${
-            categoryLabel
-              ? `
-                <span class="project-category">
-                  ${categoryLabel}
-                </span>
-              `
-              : ''
-          }
-
-          <h3>
-            ${tr(group.title)}
-          </h3>
-
-          ${
-            location
-              ? `
-                <p>
-                  ${location}
-                </p>
-              `
-              : ''
-          }
-
-        </div>
-
-      `;
-
-
-      const open =
-        () => openProject(gi, 0);
-
-
-      card.addEventListener(
-        'click',
-        open
-      );
-
-
-      card.addEventListener(
-        'keydown',
-        (e) => {
-
-          if (
-            e.key === 'Enter' ||
-            e.key === ' '
-          ) {
-
-            e.preventDefault();
-
-            open();
-
-          }
-
-        }
-      );
-
-
-      groupsContainer
-        .appendChild(card);
-
-    }
-  );
-
+function portfolioText(tag, className, value) {
+  const node = document.createElement(tag);
+  if (className) node.className = className;
+  node.textContent = value;
+  return node;
 }
-
-
+function portfolioCount(n, type) {
+  return n + ' ' + t('portfolio.sub.' + (n === 1 ? type : type + 's'));
+}
+function buildingSubcategory(group) {
+  return ['apartments','houses'].includes(group.subcategory) ? group.subcategory : 'other';
+}
+function renderGroups() {
+  if (!groupsContainer) return;
+  groupsContainer.replaceChildren();
+  const trail = document.getElementById('portfolioTrail');
+  trail.replaceChildren();
+  trail.hidden = !activeSubcategory;
+  const visible = galleryGroups.map((group,index)=>({group,index})).filter(({group})=>projectMatchesFilter(group,activeFilter));
+  let displayed = 0;
+  function makeCard(title, cover, category, detail, action, open, isCollection) {
+    const card = document.createElement('button');
+    card.type = 'button';
+    card.className = 'project-card portfolio-card' + (isCollection ? ' collection-card' : '');
+    const image = document.createElement('span');
+    image.className = 'project-image';
+    if (cover) {const img=document.createElement('img');img.src=cover;img.alt='';img.loading='lazy';image.append(img);}
+    const overlay=portfolioText('span','project-overlay',action);
+    image.append(overlay);
+    const info=document.createElement('span');info.className='project-info';
+    if(category)info.append(portfolioText('span','project-category',category));
+    info.append(portfolioText('span','portfolio-card-title',title));
+    if(detail)info.append(portfolioText('span','portfolio-card-detail',detail));
+    info.append(portfolioText('span','portfolio-card-action',action+' →'));
+    card.append(image,info);
+    card.addEventListener('click',()=>open(card));
+    groupsContainer.append(card);displayed++;
+  }
+  function showProject({group,index}) {
+    const count=Array.isArray(group.images)?group.images.length:0;
+    const loc=getProjectLocation(group);
+    const detail=[loc,portfolioCount(count,'photo')].filter(Boolean).join(' · ');
+    makeCard(tr(group.title),group.cover||group.images?.[0]?.src,getCategoryLabel(group),detail,t('portfolio.view'),card=>{projectReturnFocus=card;openProject(index,0);},false);
+  }
+  if(activeSubcategory) {
+    const back=portfolioText('button','portfolio-back','← '+t('portfolio.sub.back'));back.type='button';
+    back.addEventListener('click',()=>{activeSubcategory=null;renderGroups();groupsContainer.querySelector('button')?.focus();});
+    trail.append(back,portfolioText('span','portfolio-crumb',t('portfolio.sub.breadcrumb')+' / '+t('portfolio.sub.'+activeSubcategory)));
+    visible.filter(({group})=>projectMatchesFilter(group,'building')&&buildingSubcategory(group)===activeSubcategory).forEach(showProject);
+  } else {
+    const buildings=visible.filter(({group})=>projectMatchesFilter(group,'building'));
+    for(const sub of ['apartments','houses','other']){
+      const matches=buildings.filter(({group})=>buildingSubcategory(group)===sub);
+      if(!matches.length)continue;
+      const cover=matches[0].group.cover||matches[0].group.images?.[0]?.src;
+      makeCard(t('portfolio.sub.'+sub),cover,t('portfolio.sub.breadcrumb'),portfolioCount(matches.length,'project'),t('portfolio.sub.open'),()=>{activeSubcategory=sub;renderGroups();trail.querySelector('button')?.focus();},true);
+    }
+    visible.filter(({group})=>!projectMatchesFilter(group,'building')).forEach(showProject);
+  }
+  if(galleryEmpty)galleryEmpty.hidden=displayed>0;
+}
 
 /* --------------------------- */
 /* FILTERS                     */
@@ -985,6 +885,7 @@ filterButtons.forEach(button => {
 
       activeFilter =
         button.dataset.filter || 'all';
+      activeSubcategory = null;
 
       filterButtons.forEach(btn => {
         btn.setAttribute('aria-pressed', String((btn.dataset.filter || 'all') === activeFilter));
@@ -1146,6 +1047,10 @@ function renderProjectModal() {
 
 
 
+  const caption = document.getElementById('modalImageCaption');
+  const photoDesc = item?.desc ? tr(item.desc) : '';
+  caption.textContent = photoDesc || '';
+  caption.hidden = !photoDesc || photoDesc === description;
   modalThumbs.innerHTML = '';
 
 
@@ -1273,6 +1178,8 @@ function closeProject() {
   document.body
     .classList
     .remove('modal-open');
+  if(projectReturnFocus?.isConnected) projectReturnFocus.focus();
+  projectReturnFocus = null;
 
 }
 
