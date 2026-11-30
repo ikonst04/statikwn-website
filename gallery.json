@@ -38,7 +38,8 @@
     "location": {
       "el": "Άγιος Αθανάσιος",
       "en": "Agios Athanasios"
-    }
+    },
+    "projectNumber": 100
   },
   {
     "id": "multi-storey-apartment-building",
@@ -65,7 +66,8 @@
     "description": {
       "el": "Πολυώροφο κτίριο διαμερισμάτων με προβόλους μπαλκονιών και κομψό κατακόρυφο πυρήνα κυκλοφορίας.",
       "en": "Multi-storey apartment building with cantilevered balconies and a sleek vertical circulation core."
-    }
+    },
+    "projectNumber": 101
   },
   {
     "id": "three-storey-residential",
@@ -92,7 +94,8 @@
     "description": {
       "el": "Τριώροφη οικιστική ανάπτυξη με δώμα, ιδιωτικά μπαλκόνια και καλυμμένο χώρο στάθμευσης στο ισόγειο.",
       "en": "Three-storey residential development with rooftop terrace, private balconies, and covered ground-floor parking."
-    }
+    },
+    "projectNumber": 102
   },
   {
     "id": "sia-residence",
@@ -140,7 +143,8 @@
     "location": {
       "el": "Σια",
       "en": "Sia"
-    }
+    },
+    "projectNumber": 103
   },
   {
     "id": "agios-athanasios-two-storey-residence",
@@ -188,7 +192,8 @@
     "location": {
       "el": "Άγιος Αθανάσιος",
       "en": "Agios Athanasios"
-    }
+    },
+    "projectNumber": 104
   },
   {
     "id": "semi-detached-houses",
@@ -211,7 +216,8 @@
       "el": "Οικοδομικά Έργα",
       "en": "Building Projects"
     },
-    "subcategory": "houses"
+    "subcategory": "houses",
+    "projectNumber": 105
   },
   {
     "id": "detached-villas",
@@ -234,6 +240,7 @@
       "el": "Οικοδομικά Έργα",
       "en": "Building Projects"
     },
-    "subcategory": "houses"
+    "subcategory": "houses",
+    "projectNumber": 106
   }
 ]
