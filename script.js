@@ -453,7 +453,6 @@ const note = document.getElementById('formNote');
 
 form.addEventListener('submit', async (e) => {
   e.preventDefault();
-  if (document.querySelector('meta[name="robots"][content="noindex, nofollow"]')) {note.textContent=currentLang==='el'?'Δοκιμαστική έκδοση: το αίτημα δεν αποστέλλεται.':'Preview only: this request is not sent.';return;}
   note.textContent = t('form.sending');
   note.className = 'form-note';
 
