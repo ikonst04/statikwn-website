@@ -670,7 +670,7 @@ function getCategoryLabel(group) {
 
 
 function getProjectDisplayTitle(group) {
-  return Number.isInteger(group.projectNumber) ? `STATIKΩΝ ${group.projectNumber}` : tr(group.title);
+  return Number.isInteger(group.projectNumber) ? `STATIKΩΝ / ${group.projectNumber}` : tr(group.title);
 }
 
 function getProjectDescription(group) {
