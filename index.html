@@ -6,7 +6,7 @@
   <title data-i18n="meta.title">STATIKΩΝ — Υπηρεσίες Πολιτικού Μηχανικού</title>
   <meta name="description" data-i18n="meta.desc" content="Η STATIKΩΝ προσφέρει επαγγελματικές υπηρεσίες πολιτικού μηχανικού, στατικές μελέτες και συμβουλευτική έργων. Ζητήστε προσφορά σήμερα." />
   <meta name="theme-color" content="#10283e" />
-  <link rel="stylesheet" href="styles.css?v=6b0789f2" />
+  <link rel="stylesheet" href="styles.css?v=portfolio-3" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
   <link rel="icon" type="image/png" href="images/icon.png" />
 </head>
@@ -147,6 +147,7 @@
       </div>
 
       <!-- Cards are still generated dynamically by script.js -->
+      <div id="portfolioTrail" class="portfolio-trail" hidden></div>
       <div class="projects-grid gallery-groups" id="galleryGroups"></div>
       <p class="gallery-empty" id="galleryEmpty" data-i18n="portfolio.empty" hidden>Δεν υπάρχουν ακόμη δημοσιευμένα έργα σε αυτή την κατηγορία.</p>
 
@@ -253,6 +254,7 @@
           <img class="modal-project-image" id="modalImage" src="" alt="" />
           <button class="modal-nav modal-next" id="modalNext" type="button" aria-label="Next">&#8250;</button>
         </div>
+        <p id="modalImageCaption" class="modal-image-caption" hidden></p>
         <div class="modal-thumbs" id="modalThumbs"></div>
       </div>
 
@@ -266,6 +268,6 @@
     </div>
   </div>
 
-  <script src="script.js?v=2-release"></script>
+  <script src="script.js?v=portfolio-3"></script>
 </body>
 </html>
