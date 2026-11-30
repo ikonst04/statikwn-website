@@ -261,6 +261,88 @@ const translations = {
 };
 
 
+Object.assign(translations.el, {
+  "hero.kicker": "ΣΤΑΤΙΚΗ ΜΗΧΑΝΙΚΗ · ΚΥΠΡΟΣ",
+  "hero.title": "Σχεδιασμός με ακρίβεια.<br />Κατασκευές με ασφάλεια.",
+  "hero.subtitle": "Στατικές και αντισεισμικές μελέτες, ενίσχυση υφιστάμενων κατασκευών και τεχνική υποστήριξη από τον σχεδιασμό έως το εργοτάξιο.",
+  "services.kicker": "ΤΟ ΑΝΤΙΚΕΙΜΕΝΟ ΜΑΣ",
+  "service.cta": "Συζητήστε το έργο σας",
+  "service.struct.detail": "Στατικά μοντέλα · Υπολογισμοί · Κατασκευαστικά σχέδια",
+  "service.renov.detail": "Αποτίμηση · Διερεύνηση βλαβών · Μελέτη ενίσχυσης",
+  "service.inspect.detail": "Επιμετρήσεις · BoQ · Τεκμηρίωση ποσοτήτων",
+  "service.consult.detail": "Σχήματα ράβδων · Μήκη κοπής · Ποσότητες",
+  "service.superv.detail": "Αυτοψίες · Έλεγχοι εφαρμογής · Διατακτικά πληρωμής",
+  "service.permit.detail": "Καταγραφή βλαβών · Τεχνικές εκθέσεις",
+  "process.kicker": "ΠΩΣ ΕΡΓΑΖΟΜΑΣΤΕ",
+  "process.title": "Από την πρώτη συνάντηση έως την εφαρμογή.",
+  "process.one.title": "Κατανόηση του έργου",
+  "process.one.text": "Καταγραφή απαιτήσεων, διαθέσιμων σχεδίων και αντικειμένου ανάθεσης.",
+  "process.two.title": "Μελέτη & συντονισμός",
+  "process.two.text": "Ανάπτυξη τεχνικών λύσεων σε συνεργασία με τους εμπλεκόμενους μελετητές.",
+  "process.three.title": "Τεκμηρίωση & παράδοση",
+  "process.three.text": "Παράδοση συμφωνημένων σχεδίων, υπολογισμών ή τεχνικών εγγράφων.",
+  "audience.kicker": "ΣΥΝΕΡΓΑΣΙΕΣ",
+  "audience.title": "Τεχνικός συνεργάτης για κάθε στάδιο του έργου.",
+  "audience.arch.title": "Αρχιτέκτονες & Μελετητές",
+  "audience.arch.text": "Στατική μελέτη, συντονισμός και λύσεις συμβατές με την αρχιτεκτονική.",
+  "audience.dev.title": "Developers & Επενδυτές",
+  "audience.dev.text": "Τεχνική υποστήριξη ανάπτυξης, κατασκευασιμότητα και τεκμηρίωση ποσοτήτων.",
+  "audience.contract.title": "Εργοληπτικές Εταιρείες",
+  "audience.contract.text": "Επιμετρήσεις, πίνακες κοπής οπλισμού και υποστήριξη στο εργοτάξιο.",
+  "audience.owner.title": "Ιδιοκτήτες Ακινήτων",
+  "audience.owner.text": "Μελέτες νέων κατασκευών, αξιολόγηση υφιστάμενων κτιρίων και τεχνικές εκθέσεις.",
+  "quote.kicker": "ΕΠΙΚΟΙΝΩΝΗΣΤΕ ΜΑΖΙ ΜΑΣ",
+  "quote.title": "Ας συζητήσουμε το έργο σας.",
+  "quote.subtitle": "Περιγράψτε τις ανάγκες σας ώστε να καθορίσουμε το κατάλληλο αντικείμενο και να σας ετοιμάσουμε προσφορά.",
+  "quote.emailhelp": "Για σχέδια και συνοδευτικά έγγραφα, στείλτε μας email.",
+  "form.location": "Τοποθεσία έργου",
+  "form.company": "Εταιρεία (προαιρετικά)",
+  "form.ptype": "Υπηρεσία που σας ενδιαφέρει",
+  "form.privacy": "Τα στοιχεία σας χρησιμοποιούνται για την επικοινωνία σχετικά με το αίτημά σας. Μην συμπεριλαμβάνετε ευαίσθητα προσωπικά δεδομένα.",
+  "meta.title": "STATIKΩΝ | Στατικές & Αντισεισμικές Μελέτες στην Κύπρο",
+  "meta.desc": "Στατικές και αντισεισμικές μελέτες, ενισχύσεις, επιμετρήσεις, BoQ, BBS και τεχνικοί έλεγχοι έργων στην Κύπρο."
+});
+Object.assign(translations.en, {
+  "hero.kicker": "STRUCTURAL ENGINEERING · CYPRUS",
+  "hero.title": "Precision in design.<br />Confidence in structures.",
+  "hero.subtitle": "Structural and seismic design, strengthening of existing structures and technical support from design through construction.",
+  "services.kicker": "OUR EXPERTISE",
+  "service.cta": "Discuss your project",
+  "service.struct.detail": "Structural models · Calculations · Construction drawings",
+  "service.renov.detail": "Assessment · Damage investigation · Strengthening design",
+  "service.inspect.detail": "Quantity take-offs · BoQ · Quantity documentation",
+  "service.consult.detail": "Bar shapes · Cutting lengths · Quantities",
+  "service.superv.detail": "Site visits · Construction checks · Payment certification support",
+  "service.permit.detail": "Defect records · Technical reports",
+  "process.kicker": "HOW WE WORK",
+  "process.title": "From the first discussion to construction.",
+  "process.one.title": "Understand the project",
+  "process.one.text": "Review of requirements, available drawings and scope.",
+  "process.two.title": "Design & coordination",
+  "process.two.text": "Development of technical solutions in coordination with the design team.",
+  "process.three.title": "Documentation & delivery",
+  "process.three.text": "Delivery of agreed drawings, calculations or technical documents.",
+  "audience.kicker": "COLLABORATION",
+  "audience.title": "A technical partner at every project stage.",
+  "audience.arch.title": "Architects & Consultants",
+  "audience.arch.text": "Structural design, coordination and solutions aligned with architecture.",
+  "audience.dev.title": "Developers & Investors",
+  "audience.dev.text": "Development support, buildability and quantity documentation.",
+  "audience.contract.title": "Contractors",
+  "audience.contract.text": "Quantity take-offs, bar bending schedules and site support.",
+  "audience.owner.title": "Property Owners",
+  "audience.owner.text": "New-build design, existing building assessments and technical reports.",
+  "quote.kicker": "GET IN TOUCH",
+  "quote.title": "Let’s discuss your project.",
+  "quote.subtitle": "Tell us what you need so we can define the scope and prepare a quotation.",
+  "quote.emailhelp": "For drawings and supporting documents, please email us directly.",
+  "form.location": "Project location",
+  "form.company": "Company (optional)",
+  "form.ptype": "Service of interest",
+  "form.privacy": "Your information is used to respond to your enquiry. Please do not include sensitive personal information.",
+  "meta.title": "STATIKΩΝ | Structural & Seismic Engineering in Cyprus",
+  "meta.desc": "Structural and seismic design, strengthening, quantity take-offs, BoQ, BBS and technical inspections across Cyprus."
+});
 const SUPPORTED = ['el', 'en'];
 const DEFAULT_LANG = 'el';
 let currentLang = DEFAULT_LANG;
@@ -358,6 +440,7 @@ try {
 } catch (e) {}
 
 applyLanguage(initial);
+document.querySelectorAll('[data-service]').forEach(link => link.addEventListener('click',()=>{document.getElementById('project-type').value=link.dataset.service;}));
 
 
 
@@ -370,7 +453,7 @@ const note = document.getElementById('formNote');
 
 form.addEventListener('submit', async (e) => {
   e.preventDefault();
-
+  if (document.querySelector('meta[name="robots"][content="noindex, nofollow"]')) {note.textContent=currentLang==='el'?'Δοκιμαστική έκδοση: το αίτημα δεν αποστέλλεται.':'Preview only: this request is not sent.';return;}
   note.textContent = t('form.sending');
   note.className = 'form-note';
 
