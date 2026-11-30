@@ -669,6 +669,10 @@ function getCategoryLabel(group) {
 
 
 
+function getProjectDisplayTitle(group) {
+  return Number.isInteger(group.projectNumber) ? `STATIKΩΝ ${group.projectNumber}` : tr(group.title);
+}
+
 function getProjectDescription(group) {
 
   if (group.description) {
@@ -845,7 +849,7 @@ function renderGroups() {
     const count=Array.isArray(group.images)?group.images.length:0;
     const loc=getProjectLocation(group);
     const detail=[loc,portfolioCount(count,'photo')].filter(Boolean).join(' · ');
-    makeCard(tr(group.title),group.cover||group.images?.[0]?.src,getCategoryLabel(group),detail,t('portfolio.view'),card=>{projectReturnFocus=card;openProject(index,0);},false);
+    makeCard(getProjectDisplayTitle(group),group.cover||group.images?.[0]?.src,getCategoryLabel(group),detail,t('portfolio.view'),card=>{projectReturnFocus=card;openProject(index,0);},false);
   }
   if(activeSubcategory) {
     const back=portfolioText('button','portfolio-back','← '+t('portfolio.sub.back'));back.type='button';
@@ -938,8 +942,10 @@ function renderProjectModal() {
 
 
 
-  modalTitle.textContent =
-    tr(group.title);
+  modalTitle.textContent = getProjectDisplayTitle(group);
+  const subtitle = document.getElementById('modalProjectSubtitle');
+  subtitle.textContent = tr(group.title);
+  subtitle.hidden = !subtitle.textContent || subtitle.textContent === modalTitle.textContent;
 
 
 
